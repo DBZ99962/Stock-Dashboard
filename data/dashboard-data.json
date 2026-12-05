@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04-12-2026 02:00:29 PM",
+  "lastUpdated": "05-12-2026 11:45:16 AM",
   "locations": [
     "Ambikapur",
     "Bilaspur",
@@ -22,7 +22,7 @@
       "PartNumber": "000.001.118",
       "Description": "JOST-000.001.118-Socket Head bolt",
       "Location": "Raipur",
-      "AvailableQty": 730
+      "AvailableQty": 500
     },
     {
       "Brand": "JOST",
@@ -92,7 +92,14 @@
       "PartNumber": "0005000106J",
       "Description": "RADIATOR CAP BS2/4",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "0005000106J",
+      "Description": "RADIATOR CAP BS2/4",
+      "Location": "Indore",
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -198,6 +205,13 @@
       "Description": "TN-00881T0LINBDC1-HARVESTER 102MM-COLLAR TYPE (CW 6MM)_020",
       "Location": "Raipur",
       "AvailableQty": 96
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "00881T0LINBDC1",
+      "Description": "TN-00881T0LINBDC1-HARVESTER 102MM-COLLAR TYPE (CW 6MM)_020",
+      "Location": "Raigarh",
+      "AvailableQty": 12
     },
     {
       "Brand": "DRiV - CTOH",
@@ -519,7 +533,7 @@
       "PartNumber": "01016MPKAD0000C1",
       "Description": "TN-01016MPKAD0000C1-HERO HONDA SUPER SPLENDOR (10)",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - 2W",
@@ -540,7 +554,7 @@
       "PartNumber": "01016MPKBD0000C1",
       "Description": "TN-01016MPKBD0000C1-HERO HONDA SUPER SPLENDOR (20)",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 6
     },
     {
       "Brand": "DRiV - 2W",
@@ -555,13 +569,6 @@
       "Description": "TN-01016MPKBD0000C1-HERO HONDA SUPER SPLENDOR (20)",
       "Location": "Korba",
       "AvailableQty": 29
-    },
-    {
-      "Brand": "DRiV - 2W",
-      "PartNumber": "01016MPKCD0000C1",
-      "Description": "TN-01016MPKCD0000C1-HERO HONDA SUPER SPLENDOR (30)",
-      "Location": "Raipur",
-      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - 2W",
@@ -638,7 +645,7 @@
       "PartNumber": "01018MPKAD0000C1",
       "Description": "TN-01018MPKAD0000C1-HONDA SHINE (10)",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - 2W",
@@ -652,7 +659,7 @@
       "PartNumber": "01018MPKBD0000C1",
       "Description": "TN-01018MPKBD0000C1-HONDA SHINE (20)",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 3
     },
     {
       "Brand": "DRiV - 2W",
@@ -694,7 +701,7 @@
       "PartNumber": "01018MPKSD0000C1",
       "Description": "TN-01018MPKSD0000C1-HONDA SHINE (STD)",
       "Location": "Raipur",
-      "AvailableQty": 27
+      "AvailableQty": 25
     },
     {
       "Brand": "DRiV - 2W",
@@ -1422,7 +1429,7 @@
       "PartNumber": "01041MPKAD0000C1",
       "Description": "TN-01041MPKAD0000C1-HONDA CB TWISTER (10)",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - 2W",
@@ -1443,7 +1450,7 @@
       "PartNumber": "01041MPKBD0000C1",
       "Description": "TN-01041MPKBD0000C1-HONDA CB TWISTER (20)",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 3
     },
     {
       "Brand": "DRiV - 2W",
@@ -1464,7 +1471,7 @@
       "PartNumber": "01041MPKCD0000C1",
       "Description": "TN-01041MPKCD0000C1-HONDA CB TWISTER (30)",
       "Location": "Raipur",
-      "AvailableQty": 27
+      "AvailableQty": 17
     },
     {
       "Brand": "DRiV - 2W",
@@ -1485,7 +1492,7 @@
       "PartNumber": "01041MPKDD0000C1",
       "Description": "TN-01041MPKDD0000C1-HONDA CB TWISTER (40)",
       "Location": "Raipur",
-      "AvailableQty": 41
+      "AvailableQty": 39
     },
     {
       "Brand": "DRiV - 2W",
@@ -1534,7 +1541,7 @@
       "PartNumber": "01043MPKAD0000C1",
       "Description": "TN-01043MPKAD0000C1-HONDA DREAM YUGA/ NEO (10)",
       "Location": "Raipur",
-      "AvailableQty": 34
+      "AvailableQty": 29
     },
     {
       "Brand": "DRiV - 2W",
@@ -1548,7 +1555,7 @@
       "PartNumber": "01043MPKBD0000C1",
       "Description": "TN-01043MPKBD0000C1-HONDA DREAM YUGA/ NEO (20)",
       "Location": "Raipur",
-      "AvailableQty": 32
+      "AvailableQty": 27
     },
     {
       "Brand": "DRiV - 2W",
@@ -1562,7 +1569,7 @@
       "PartNumber": "01043MPKCD0000C1",
       "Description": "TN-01043MPKCD0000C1-HONDA DREAM YUGA/ NEO (30)",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 8
     },
     {
       "Brand": "DRiV - 2W",
@@ -1688,7 +1695,7 @@
       "PartNumber": "01046MPKAD0000C1",
       "Description": "TN-01046MPKAD0000C1-TVS VICTOR 3V/NTORQ (10)",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 13
     },
     {
       "Brand": "DRiV - 2W",
@@ -1772,7 +1779,7 @@
       "PartNumber": "01050MPKBD0000C1",
       "Description": "TN-01050MPKBD0000C1-BAJAJ DISCOVER 100CC (20)",
       "Location": "Korba",
-      "AvailableQty": 25
+      "AvailableQty": 20
     },
     {
       "Brand": "DRiV - 2W",
@@ -1786,7 +1793,7 @@
       "PartNumber": "01050MPKCD0000C1",
       "Description": "TN-01050MPKCD0000C1-BAJAJ DISCOVER 100CC (30)",
       "Location": "Korba",
-      "AvailableQty": 31
+      "AvailableQty": 26
     },
     {
       "Brand": "DRiV - 2W",
@@ -1800,21 +1807,21 @@
       "PartNumber": "01050MPKDD0000C1",
       "Description": "TN-01050MPKDD0000C1-BAJAJ DISCOVER 100CC (40)",
       "Location": "Korba",
-      "AvailableQty": 28
+      "AvailableQty": 23
     },
     {
       "Brand": "DRiV - 2W",
       "PartNumber": "01050MPKSD0000C1",
       "Description": "TN-01050MPKSD0000C1-BAJAJ DISCOVER 100CC (STD)",
       "Location": "Raipur",
-      "AvailableQty": 17
+      "AvailableQty": 15
     },
     {
       "Brand": "DRiV - 2W",
       "PartNumber": "01050MPKSD0000C1",
       "Description": "TN-01050MPKSD0000C1-BAJAJ DISCOVER 100CC (STD)",
       "Location": "Korba",
-      "AvailableQty": 28
+      "AvailableQty": 23
     },
     {
       "Brand": "DRiV - 2W",
@@ -1891,7 +1898,7 @@
       "PartNumber": "01055MKLSD0000C1",
       "Description": "TN-01055MKLSD0000C1-BAJAJ PLATINA 100 ES",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 14
     },
     {
       "Brand": "DRiV - 2W",
@@ -1899,13 +1906,6 @@
       "Description": "TN-01055MKLSD0000C1-BAJAJ PLATINA 100 ES",
       "Location": "Korba",
       "AvailableQty": 29
-    },
-    {
-      "Brand": "DRiV - 2W",
-      "PartNumber": "01055MPKAD000MC1",
-      "Description": "TN-01055MPKAD000MC1-BAJAJ PLATINA ES 100CC-MOLY (10)",
-      "Location": "Raipur",
-      "AvailableQty": 8
     },
     {
       "Brand": "DRiV - 2W",
@@ -1919,7 +1919,7 @@
       "PartNumber": "01055MPKBD000MC1",
       "Description": "TN-01055MPKBD000MC1-BAJAJ PLATINA ES 100CC-MOLY (20)",
       "Location": "Raipur",
-      "AvailableQty": 12
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - 2W",
@@ -1947,7 +1947,7 @@
       "PartNumber": "01055MPKCD000MC1",
       "Description": "TN-01055MPKCD000MC1-BAJAJ PLATINA ES 100CC-MOLY (30)",
       "Location": "Korba",
-      "AvailableQty": 45
+      "AvailableQty": 40
     },
     {
       "Brand": "DRiV - 2W",
@@ -1968,7 +1968,7 @@
       "PartNumber": "01055MPKDD000MC1",
       "Description": "TN-01055MPKDD000MC1-BAJAJ PLATINA ES 100CC-MOLY (40)",
       "Location": "Korba",
-      "AvailableQty": 38
+      "AvailableQty": 33
     },
     {
       "Brand": "DRiV - 2W",
@@ -1989,7 +1989,7 @@
       "PartNumber": "01055MPKSD000MC1",
       "Description": "TN-01055MPKSD000MC1-BAJAJ PLATINA ES 100CC-MOLY (STD)",
       "Location": "Korba",
-      "AvailableQty": 27
+      "AvailableQty": 22
     },
     {
       "Brand": "DRiV - 2W",
@@ -2192,7 +2192,7 @@
       "PartNumber": "01064MPKAD0000C1",
       "Description": "TN-01064MPKAD0000C1-HONDA SHINE/SHINE SP125 BSVI - PPCR (10)",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 16
     },
     {
       "Brand": "DRiV - 2W",
@@ -2213,7 +2213,7 @@
       "PartNumber": "01064MPKBD0000C1",
       "Description": "TN-01064MPKBD0000C1-HONDA SHINE/SHINE SP125 BSVI - PPCR (20)",
       "Location": "Raipur",
-      "AvailableQty": 17
+      "AvailableQty": 15
     },
     {
       "Brand": "DRiV - 2W",
@@ -3116,7 +3116,7 @@
       "PartNumber": "01087MKLSD0000C1",
       "Description": "TN-01087MKLSD0000C1-HONDA ACTIVA 125CC-BS6-BLOCK KIT",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - 2W",
@@ -3130,7 +3130,7 @@
       "PartNumber": "01087MPKAD0000C1",
       "Description": "TN-01087MPKAD0000C1-HONDA ACTIVA 125CC BSVI - PPCR (10)",
       "Location": "Raipur",
-      "AvailableQty": 25
+      "AvailableQty": 22
     },
     {
       "Brand": "DRiV - 2W",
@@ -3151,7 +3151,7 @@
       "PartNumber": "01087MPKBD0000C1",
       "Description": "TN-01087MPKBD0000C1-HONDA ACTIVA 125CC BSVI - PPCR (20)",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - 2W",
@@ -3788,7 +3788,7 @@
       "PartNumber": "01380MPKAD0000C1",
       "Description": "TN-01380MPKAD0000C1-HERO HONDA GN-5 (10)",
       "Location": "Raipur",
-      "AvailableQty": 1196
+      "AvailableQty": 1166
     },
     {
       "Brand": "DRiV - 2W",
@@ -3816,7 +3816,7 @@
       "PartNumber": "01380MPKBD0000C1",
       "Description": "TN-01380MPKBD0000C1-HERO HONDA GN-5 (20)",
       "Location": "Raipur",
-      "AvailableQty": 281
+      "AvailableQty": 256
     },
     {
       "Brand": "DRiV - 2W",
@@ -3844,7 +3844,7 @@
       "PartNumber": "01380MPKCD0000C1",
       "Description": "TN-01380MPKCD0000C1-HERO HONDA GN-5 (30)",
       "Location": "Raipur",
-      "AvailableQty": 220
+      "AvailableQty": 196
     },
     {
       "Brand": "DRiV - 2W",
@@ -3900,7 +3900,7 @@
       "PartNumber": "01380MPKSD0000C1",
       "Description": "TN-01380MPKSD0000C1-HERO HONDA GN-5 (STD)",
       "Location": "Raipur",
-      "AvailableQty": 201
+      "AvailableQty": 198
     },
     {
       "Brand": "DRiV - 2W",
@@ -4194,7 +4194,7 @@
       "PartNumber": "01651MPKCD0000C1",
       "Description": "TN-01651MPKCD0000C1-BAJAJ CT 100 (30)",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 16
     },
     {
       "Brand": "DRiV - 2W",
@@ -4362,7 +4362,7 @@
       "PartNumber": "01789MPKAD0000C1",
       "Description": "TN-01789MPKAD0000C1-TVS SUPER XL 4S (10)",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - 2W",
@@ -4383,7 +4383,7 @@
       "PartNumber": "01789MPKBD0000C1",
       "Description": "TN-01789MPKBD0000C1-TVS SUPER XL 4S (20)",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 6
     },
     {
       "Brand": "DRiV - 2W",
@@ -4481,7 +4481,7 @@
       "PartNumber": "01790MPKAD0000C1",
       "Description": "TN-01790MPKAD0000C1-TVS SUPER XLN (10)",
       "Location": "Raipur",
-      "AvailableQty": 19
+      "AvailableQty": 12
     },
     {
       "Brand": "DRiV - 2W",
@@ -4495,7 +4495,7 @@
       "PartNumber": "01790MPKBD0000C1",
       "Description": "TN-01790MPKBD0000C1-TVS SUPER XLN (20)",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 3
     },
     {
       "Brand": "DRiV - 2W",
@@ -4509,7 +4509,7 @@
       "PartNumber": "01790MPKCD0000C1",
       "Description": "TN-01790MPKCD0000C1-TVS SUPER XLN (30)",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 10
     },
     {
       "Brand": "DRiV - 2W",
@@ -4523,7 +4523,7 @@
       "PartNumber": "01790MPKDD0000C1",
       "Description": "TN-01790MPKDD0000C1-TVS SUPER XLN (40)",
       "Location": "Raipur",
-      "AvailableQty": 18
+      "AvailableQty": 16
     },
     {
       "Brand": "DRiV - 2W",
@@ -4537,7 +4537,7 @@
       "PartNumber": "01790MPKSD0000C1",
       "Description": "TN-01790MPKSD0000C1-TVS SUPER XLN (STD)",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 10
     },
     {
       "Brand": "DRiV - 2W",
@@ -5412,7 +5412,7 @@
       "PartNumber": "01872MPKAD0000C1",
       "Description": "TN-01872MPKAD0000C1-PASSION EX PRO/SPLENDOR 100CC BS6 (10)",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 10
     },
     {
       "Brand": "DRiV - 2W",
@@ -5433,7 +5433,7 @@
       "PartNumber": "01872MPKBD0000C1",
       "Description": "TN-01872MPKBD0000C1-PASSION EX PRO/SPLENDOR 100CC BS6 (20)",
       "Location": "Raipur",
-      "AvailableQty": 14
+      "AvailableQty": 12
     },
     {
       "Brand": "DRiV - 2W",
@@ -5454,7 +5454,7 @@
       "PartNumber": "01872MPKCD0000C1",
       "Description": "TN-01872MPKCD0000C1-PASSION EX PRO/SPLENDOR 100CC BS6 (30)",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "DRiV - 2W",
@@ -5622,7 +5622,7 @@
       "PartNumber": "01904BTSAD0000C1",
       "Description": "TN-01904BTSAD0000C1-HONDA ACTIVA AS CAST-NICKEL (10)",
       "Location": "Raipur",
-      "AvailableQty": 40
+      "AvailableQty": 35
     },
     {
       "Brand": "DRiV - 2W",
@@ -5643,7 +5643,7 @@
       "PartNumber": "01904BTSBD0000C1",
       "Description": "TN-01904BTSBD0000C1-HONDA ACTIVA AS CAST-NICKEL (20)",
       "Location": "Raipur",
-      "AvailableQty": 33
+      "AvailableQty": 30
     },
     {
       "Brand": "DRiV - 2W",
@@ -5664,7 +5664,7 @@
       "PartNumber": "01904BTSCD0000C1",
       "Description": "TN-01904BTSCD0000C1-HONDA ACTIVA AS CAST-NICKEL (30)",
       "Location": "Raipur",
-      "AvailableQty": 39
+      "AvailableQty": 36
     },
     {
       "Brand": "DRiV - 2W",
@@ -5706,7 +5706,7 @@
       "PartNumber": "01904BTSSD0000C1",
       "Description": "TN-01904BTSSD0000C1-HONDA ACTIVA AS CAST-NICKEL (STD)",
       "Location": "Raipur",
-      "AvailableQty": 40
+      "AvailableQty": 37
     },
     {
       "Brand": "DRiV - 2W",
@@ -5930,7 +5930,7 @@
       "PartNumber": "01940MPKBD0000C1",
       "Description": "TN-01940MPKBD0000C1-HONDA ACTIVA 100CC (20)",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 18
     },
     {
       "Brand": "DRiV - 2W",
@@ -5951,7 +5951,7 @@
       "PartNumber": "01940MPKCD0000C1",
       "Description": "TN-01940MPKCD0000C1-HONDA ACTIVA 100CC (30)",
       "Location": "Raipur",
-      "AvailableQty": 22
+      "AvailableQty": 20
     },
     {
       "Brand": "DRiV - 2W",
@@ -6238,7 +6238,7 @@
       "PartNumber": "01984MPKAD0000C1",
       "Description": "TN-01984MPKAD0000C1-HONDA ACTIVA 3G/I/DIO 110CC (10)",
       "Location": "Raipur",
-      "AvailableQty": 12
+      "AvailableQty": 5
     },
     {
       "Brand": "DRiV - 2W",
@@ -6252,7 +6252,7 @@
       "PartNumber": "01984MPKBD0000C1",
       "Description": "TN-01984MPKBD0000C1-HONDA ACTIVA 3G/I/DIO 110CC (20)",
       "Location": "Raipur",
-      "AvailableQty": 38
+      "AvailableQty": 31
     },
     {
       "Brand": "DRiV - 2W",
@@ -6266,7 +6266,7 @@
       "PartNumber": "01984MPKCD0000C1",
       "Description": "TN-01984MPKCD0000C1-HONDA ACTIVA 3G/I/DIO 110CC (30)",
       "Location": "Raipur",
-      "AvailableQty": 39
+      "AvailableQty": 37
     },
     {
       "Brand": "DRiV - 2W",
@@ -6693,7 +6693,7 @@
       "PartNumber": "02043MPKBD0000C1",
       "Description": "TN-02043MPKBD0000C1-BAJAJ DISCOVER 110 (MC) (20)",
       "Location": "Raipur",
-      "AvailableQty": 13
+      "AvailableQty": 10
     },
     {
       "Brand": "DRiV - 2W",
@@ -6909,6 +6909,13 @@
       "Brand": "DRiV - LV",
       "PartNumber": "03362MPLSD0000C2",
       "Description": "TN-03362MPLSD0000C2-TATA MEGA TC 800 LINER KIT",
+      "Location": "Raigarh",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "DRiV - LV",
+      "PartNumber": "03362MPLSD0000C2",
+      "Description": "TN-03362MPLSD0000C2-TATA MEGA TC 800 LINER KIT",
       "Location": "Jabalpur",
       "AvailableQty": 22
     },
@@ -6980,7 +6987,7 @@
       "PartNumber": "03410MPLSD0000C4",
       "Description": "TN-03410MPLSD0000C4-MARUTI EECO LINER KIT",
       "Location": "Raipur",
-      "AvailableQty": 29
+      "AvailableQty": 28
     },
     {
       "Brand": "DRiV - LV",
@@ -7281,7 +7288,7 @@
       "PartNumber": "03693MPLSD0000C1",
       "Description": "TN-03693MPLSD0000C1-MAHINDRA JEETO BLOCK KIT",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 7
     },
     {
       "Brand": "DRiV - LV",
@@ -7442,7 +7449,7 @@
       "PartNumber": "0423530172J",
       "Description": "HEX NUT (MACHINED) BS1/2/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 1
+      "AvailableQty": 51
     },
     {
       "Brand": "TATA Motors",
@@ -8296,7 +8303,7 @@
       "PartNumber": "05811PPCSDCG00C1",
       "Description": "TN-05811PPCSDCG00C1-HARVESTOR B SERIES EURO II",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - CTOH",
@@ -8352,7 +8359,7 @@
       "PartNumber": "05815PPCSDCG00C1",
       "Description": "TN-05815PPCSDCG00C1-HARVESTOR B SERIES EURO III MOD - 05816PPCSD (BLACK)",
       "Location": "Raipur",
-      "AvailableQty": 49
+      "AvailableQty": 48
     },
     {
       "Brand": "DRiV - CTOH",
@@ -8380,7 +8387,7 @@
       "PartNumber": "05815PPCSDCG00C1",
       "Description": "TN-05815PPCSDCG00C1-HARVESTOR B SERIES EURO III MOD - 05816PPCSD (BLACK)",
       "Location": "Raigarh",
-      "AvailableQty": 13
+      "AvailableQty": 14
     },
     {
       "Brand": "DRiV - CTOH",
@@ -8429,7 +8436,7 @@
       "PartNumber": "05816PPCSD000MC1",
       "Description": "TN-05816PPCSD000MC1-HARVESTOR B SERIES EURO III-MOLY COATED - 05815PPCSDCG (WHITE)",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - CTOH",
@@ -8513,14 +8520,14 @@
       "PartNumber": "05822PPCSD0000C1",
       "Description": "TN-05822PPCSD0000C1-CUMMINS 6BT EURO 4",
       "Location": "Raigarh",
-      "AvailableQty": 4
+      "AvailableQty": 5
     },
     {
       "Brand": "DRiV - LV",
       "PartNumber": "05909MPLSD0000C1",
       "Description": "TN-05909MPLSD0000C1-Model-SONALIKA Dia 102 Cylinder Kit",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 29
     },
     {
       "Brand": "DRiV - LV",
@@ -8555,7 +8562,7 @@
       "PartNumber": "06061PPCSD0000C1",
       "Description": "TN-06061PPCSD0000C1-Sundram Clayton AC 80mm 3RV Modified",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 5
     },
     {
       "Brand": "DRiV - LV",
@@ -8933,7 +8940,7 @@
       "PartNumber": "0910104",
       "Description": "RSB-0910104-Jaw-0910135",
       "Location": "Raipur",
-      "AvailableQty": 20
+      "AvailableQty": 19
     },
     {
       "Brand": "RSB",
@@ -8954,7 +8961,7 @@
       "PartNumber": "0910110",
       "Description": "RSB-0910110-Grip Bush",
       "Location": "Raipur",
-      "AvailableQty": 19
+      "AvailableQty": 14
     },
     {
       "Brand": "RSB",
@@ -8975,7 +8982,7 @@
       "PartNumber": "0910111",
       "Description": "RSB-0910111-Socket Head Bolt -M12X25Lg",
       "Location": "Raipur",
-      "AvailableQty": 100
+      "AvailableQty": 50
     },
     {
       "Brand": "RSB",
@@ -10354,7 +10361,7 @@
       "PartNumber": "206729100121",
       "Description": "CLUTCH MASTER CYL. 25.4 DIA. BS2/3",
       "Location": "Raigarh",
-      "AvailableQty": 1
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -12031,13 +12038,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "217146100102",
-      "Description": "ASSY. STG. GEAR BOX & MTG.BKT(RH)BS2/3/4",
-      "Location": "Indore",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "217146800117",
       "Description": "PRESSURE LINE HOSE ASSEMBLY",
       "Location": "Raipur",
@@ -12496,7 +12496,7 @@
       "PartNumber": "220747700108",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS3/4",
       "Location": "Indore",
-      "AvailableQty": 7
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -12538,7 +12538,7 @@
       "PartNumber": "220747709902",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 303
+      "AvailableQty": 302
     },
     {
       "Brand": "TATA MOTORS",
@@ -12566,14 +12566,14 @@
       "PartNumber": "220747709902",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 59
+      "AvailableQty": 41
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "220747709902",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS3/4",
       "Location": "Indore",
-      "AvailableQty": 270
+      "AvailableQty": 266
     },
     {
       "Brand": "TATA MOTORS",
@@ -12902,7 +12902,7 @@
       "PartNumber": "250526203802",
       "Description": "SYNCHRO CONE BS1/2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -12945,6 +12945,13 @@
       "Description": "OIL SEAL(REAR)(58X75X11) BS3/4/6",
       "Location": "Indore",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "250526207809",
+      "Description": "OIL SEAL(REAR)(58X75X11) BS3/4/6",
+      "Location": "Jabalpur",
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -14036,7 +14043,7 @@
       "PartNumber": "251626356102",
       "Description": "TH WASHER REV IDLER GEAR",
       "Location": "Indore",
-      "AvailableQty": 16
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -14918,7 +14925,7 @@
       "PartNumber": "252509120239",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS2/3",
       "Location": "Raipur",
-      "AvailableQty": 83
+      "AvailableQty": 81
     },
     {
       "Brand": "TATA MOTORS",
@@ -14946,14 +14953,14 @@
       "PartNumber": "252509120239",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS2/3",
       "Location": "Indore",
-      "AvailableQty": 59
+      "AvailableQty": 56
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "252509120239",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS2/3",
       "Location": "Jabalpur",
-      "AvailableQty": 72
+      "AvailableQty": 69
     },
     {
       "Brand": "TATA MOTORS",
@@ -15321,13 +15328,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "252518100148",
-      "Description": "ASSY. OIL PUMP W/STRAINER (50MM G) BS1-4",
-      "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "252518100150",
       "Description": "ASSY.OIL PUMP WITH STRAINER (50 MM GEAR)",
       "Location": "Indore",
@@ -15339,13 +15339,6 @@
       "Description": "OIL FILTER ELEMENT (CARTRIDGE) BS1/2/3",
       "Location": "Raipur",
       "AvailableQty": 19
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "252518130124",
-      "Description": "OIL FILTER ELEMENT (CARTRIDGE) BS1/2/3",
-      "Location": "Indore",
-      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -15380,7 +15373,7 @@
       "PartNumber": "252518130139",
       "Description": "OIL FILTER ELEMENT SPINON BS2/3/4",
       "Location": "Indore",
-      "AvailableQty": 11
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -15429,7 +15422,7 @@
       "PartNumber": "252518130164",
       "Description": "OIL FILTER ELEMENT SPINON BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 9
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -16105,13 +16098,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "252703113709",
-      "Description": "FLYWHEEL HOUSING",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "252703120110",
       "Description": "SET MAIN BEARING STD 497 (709)",
       "Location": "Raipur",
@@ -16353,7 +16339,7 @@
       "PartNumber": "252709119902",
       "Description": "FUEL FILTER ELEMENT 497/697 BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 2
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -16472,14 +16458,14 @@
       "PartNumber": "252709120186",
       "Description": "ASSY. HEAD (FUEL-WATER SEP) BS2/3",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "252709120186",
       "Description": "ASSY. HEAD (FUEL-WATER SEP) BS2/3",
       "Location": "Raigarh",
-      "AvailableQty": 5
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -16535,7 +16521,7 @@
       "PartNumber": "252709120255",
       "Description": "ASSY. AUTODRAIN VALVE BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -16598,7 +16584,7 @@
       "PartNumber": "252709120259",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS2/3",
       "Location": "Jabalpur",
-      "AvailableQty": 77
+      "AvailableQty": 72
     },
     {
       "Brand": "TATA Motors",
@@ -16626,7 +16612,7 @@
       "PartNumber": "252709130329",
       "Description": "AIR FILTER ELEMENT-PRIMARY BS2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -16640,7 +16626,7 @@
       "PartNumber": "252709130329",
       "Description": "AIR FILTER ELEMENT-PRIMARY BS2/3/4",
       "Location": "Indore",
-      "AvailableQty": 35
+      "AvailableQty": 31
     },
     {
       "Brand": "TATA Motors",
@@ -16717,7 +16703,7 @@
       "PartNumber": "252709140258",
       "Description": "AIR FILTER ELEMENT - PRIMARY BS3/4/6",
       "Location": "Jabalpur",
-      "AvailableQty": 4
+      "AvailableQty": 32
     },
     {
       "Brand": "TATA MOTORS",
@@ -16759,7 +16745,14 @@
       "PartNumber": "252709140259",
       "Description": "AIR FILTER ELEMENT(SAFETY) 497Y1 BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "252709140259",
+      "Description": "AIR FILTER ELEMENT(SAFETY) 497Y1 BS3/4/6",
+      "Location": "Jabalpur",
+      "AvailableQty": 33
     },
     {
       "Brand": "TATA Motors",
@@ -16962,7 +16955,7 @@
       "PartNumber": "252718130132",
       "Description": "OIL FILTER ELEMENT SPINON BS2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 53
+      "AvailableQty": 50
     },
     {
       "Brand": "TATA Motors",
@@ -16997,7 +16990,7 @@
       "PartNumber": "252718130132",
       "Description": "OIL FILTER ELEMENT SPINON BS2/3/4",
       "Location": "Neemuch",
-      "AvailableQty": 24
+      "AvailableQty": 36
     },
     {
       "Brand": "TATA Motors",
@@ -17053,14 +17046,14 @@
       "PartNumber": "252718130145",
       "Description": "OIL FILTER ELEMENT SPINON BS3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 75
+      "AvailableQty": 69
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "252718130145",
       "Description": "OIL FILTER ELEMENT SPINON BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 235
+      "AvailableQty": 231
     },
     {
       "Brand": "TATA MOTORS",
@@ -17521,8 +17514,8 @@
       "Brand": "TATA Motors",
       "PartNumber": "253403107802",
       "Description": "OIL SEAL REAR (PTEF) BS2/3/4",
-      "Location": "Jabalpur",
-      "AvailableQty": 2
+      "Location": "Indore",
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -17642,13 +17635,6 @@
       "Description": "SET CON ROD BRG OS4 4SP/497 (407/709)",
       "Location": "Raipur",
       "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "253405110102",
-      "Description": "CAM SHAFT GEAR & DRIVE GEAR(FIP)",
-      "Location": "Jabalpur",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -17834,10 +17820,24 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "253409110117",
+      "Description": "ASSY. FUEL FILTER DELPHI",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "253409110119",
       "Description": "ASSY. PRE FILTER (5 MICRON) BS3",
       "Location": "Jabalpur",
       "AvailableQty": 7
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "253409110121",
+      "Description": "ASSY. FUEL PRE FILTER",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -18457,6 +18457,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "253423126314",
+      "Description": "POLY V BELT AC COMP BS6-PH2",
+      "Location": "Jabalpur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "253423400166",
       "Description": "ARRGT.ASSY TENSIONING ROD",
       "Location": "Indore",
@@ -18550,6 +18557,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "253450106962",
       "Description": "PIPE BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "253450110168",
+      "Description": "ASSEMBLY HOSE WITH T CONNECTER",
       "Location": "Jabalpur",
       "AvailableQty": 2
     },
@@ -18691,7 +18705,7 @@
       "PartNumber": "254705116312",
       "Description": "TIMING BELT -ACE BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 6
+      "AvailableQty": 56
     },
     {
       "Brand": "TATA Motors",
@@ -18769,6 +18783,13 @@
       "Description": "ENGINE MOUNTING ARM (RH)",
       "Location": "Jabalpur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "254723123101",
+      "Description": "D.G.BALL BEARING",
+      "Location": "Jabalpur",
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -19265,7 +19286,7 @@
       "PartNumber": "257428207802",
       "Description": "OIL SEAL BS1/2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 37
+      "AvailableQty": 27
     },
     {
       "Brand": "TATA MOTORS",
@@ -19286,7 +19307,7 @@
       "PartNumber": "257428207802",
       "Description": "OIL SEAL BS1/2/3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA MOTORS",
@@ -19629,7 +19650,7 @@
       "PartNumber": "257624200118",
       "Description": "ENGINE MOUNTING REAR BS1/2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 143
+      "AvailableQty": 137
     },
     {
       "Brand": "TATA MOTORS",
@@ -19657,7 +19678,7 @@
       "PartNumber": "257624200118",
       "Description": "ENGINE MOUNTING REAR BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 58
+      "AvailableQty": 56
     },
     {
       "Brand": "TATA MOTORS",
@@ -19797,7 +19818,7 @@
       "PartNumber": "257633206709",
       "Description": "KING PIN STD BS1/2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 13
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -19965,7 +19986,7 @@
       "PartNumber": "257635115302",
       "Description": "GASKET CARRIER RA109 BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 10
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -19986,7 +20007,7 @@
       "PartNumber": "257635303102",
       "Description": "TAPER ROLLER BRG-77213-RA109 BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 14
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -19994,13 +20015,6 @@
       "Description": "CYL ROLLER BEARING-NS1909S-RA109 BS3/4/6",
       "Location": "Raipur",
       "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "257635303104",
-      "Description": "CYL ROLLER BEARING-NS1909S-RA109 BS3/4/6",
-      "Location": "Raigarh",
-      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -20274,13 +20288,6 @@
       "Description": "ASSY. FRAME COMP. REG.WINDOW BS1/2/3/4/6",
       "Location": "Raipur",
       "AvailableQty": 8
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "257672502303",
-      "Description": "GLASS PANE REG. WINDOW BS1/2/3/4/6",
-      "Location": "Raipur",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -21219,13 +21226,6 @@
       "Description": "HAND BRAKE VALVE(VOSS) BS1/2/3/4/6",
       "Location": "Neemuch",
       "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "263243700155",
-      "Description": "FOUR CIRCUIT PROTECTION VALVE BS2/3/4",
-      "Location": "Raipur",
-      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -22839,6 +22839,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "265142700183",
+      "Description": "ASSY.PARKING BRAKE CABLE FRONT",
+      "Location": "Jabalpur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "265142800101",
       "Description": "ASSY.HOSE",
       "Location": "Raipur",
@@ -22877,7 +22884,7 @@
       "PartNumber": "265146600102",
       "Description": "ASSY. UNIVERSAL JOINT BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 14
+      "AvailableQty": 12
     },
     {
       "Brand": "TATA Motors",
@@ -22989,7 +22996,7 @@
       "PartNumber": "265172300111",
       "Description": "ASSY. DOOR LOCK COMP. LH BS1/2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 39
+      "AvailableQty": 37
     },
     {
       "Brand": "TATA Motors",
@@ -23003,7 +23010,7 @@
       "PartNumber": "265172300112",
       "Description": "ASSY. DOOR LOCK COMP. RH BS1/2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 71
+      "AvailableQty": 69
     },
     {
       "Brand": "TATA Motors",
@@ -23044,13 +23051,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "265172500130",
       "Description": "WINDOW REGULATOR LH BS1/2/3/4/6",
-      "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "265172500130",
-      "Description": "WINDOW REGULATOR LH BS1/2/3/4/6",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -23059,7 +23059,7 @@
       "PartNumber": "265172500131",
       "Description": "WINDOW REGULATOR RH BS1/2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 12
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -23948,7 +23948,7 @@
       "PartNumber": "266835603101",
       "Description": "TAPER ROLLER BRG INNER-683/672-BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 19
+      "AvailableQty": 17
     },
     {
       "Brand": "TATA Motors",
@@ -23983,7 +23983,7 @@
       "PartNumber": "266835603102",
       "Description": "TAPER ROLLER BEARING-OUTER-32217-BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 16
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA Motors",
@@ -24004,7 +24004,7 @@
       "PartNumber": "266835604701",
       "Description": "COVER REAR HUB",
       "Location": "Indore",
-      "AvailableQty": 12
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -24242,7 +24242,7 @@
       "PartNumber": "266935303101",
       "Description": "TAPER ROLLER BEARING-32020-RA109-BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -27132,13 +27132,6 @@
       "Brand": "TATA MOTORS",
       "PartNumber": "269126204630",
       "Description": "SYNC RING 5TH/6TH SPD 23T/51T",
-      "Location": "Raigarh",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA MOTORS",
-      "PartNumber": "269126204630",
-      "Description": "SYNC RING 5TH/6TH SPD 23T/51T",
       "Location": "Indore",
       "AvailableQty": 9
     },
@@ -27371,14 +27364,14 @@
       "PartNumber": "269126204655",
       "Description": "SYNCHRO CONE 1/2/3/4/5/6 51T/132D G750",
       "Location": "Raigarh",
-      "AvailableQty": 32
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "269126204655",
       "Description": "SYNCHRO CONE 1/2/3/4/5/6 51T/132D G750",
       "Location": "Indore",
-      "AvailableQty": 110
+      "AvailableQty": 164
     },
     {
       "Brand": "TATA Motors",
@@ -27504,7 +27497,7 @@
       "PartNumber": "269126204670",
       "Description": "SHIFTER SLEEVE 51T 1/2/3/4/5/6 SPD-G750",
       "Location": "Raigarh",
-      "AvailableQty": 7
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -27616,7 +27609,7 @@
       "PartNumber": "269126205429",
       "Description": "GEAR 5TH SPD MAIN SHAFT 19T/23T G750",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -27742,7 +27735,7 @@
       "PartNumber": "269126205452",
       "Description": "GEAR 2ND SPD MAIN SHAFT 36T/42T G750",
       "Location": "Raigarh",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -28057,7 +28050,7 @@
       "PartNumber": "269126207913",
       "Description": "MAIN SHAFT 34T/26T/38T/26T/26S G750",
       "Location": "Indore",
-      "AvailableQty": 10
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -28260,7 +28253,7 @@
       "PartNumber": "269126208659",
       "Description": "SPACER (M/SHAFT) 4TH SPEED GEAR BS1-6",
       "Location": "Raipur",
-      "AvailableQty": 33
+      "AvailableQty": 31
     },
     {
       "Brand": "TATA MOTORS",
@@ -28596,7 +28589,7 @@
       "PartNumber": "269126253113",
       "Description": "ROLLER THRUST BRG 25.40X7.93X7.93 G600 B",
       "Location": "Neemuch",
-      "AvailableQty": 90
+      "AvailableQty": 135
     },
     {
       "Brand": "TATA Motors",
@@ -28680,7 +28673,14 @@
       "PartNumber": "269126257808",
       "Description": "OIL SEAL BS1/2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 23
+      "AvailableQty": 20
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "269126257808",
+      "Description": "OIL SEAL BS1/2/3/4/6",
+      "Location": "Jagdalpur",
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA MOTORS",
@@ -29114,7 +29114,7 @@
       "PartNumber": "269126305436",
       "Description": "GEAR 3RD SPD COUNTER SHAFT 23T G750",
       "Location": "Raigarh",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -29433,6 +29433,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "269126403709",
+      "Description": "GEARBOX MTG ADAPTOR CUM COVER",
+      "Location": "Raigarh",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "269126404601",
       "Description": "COUPLER SLEEVE (AXIAL PISTON PUMP",
       "Location": "Raipur",
@@ -29597,13 +29604,6 @@
       "PartNumber": "269126515125",
       "Description": "SHIFTER FORK 1ST/2ND & 3RD/4TH G750",
       "Location": "Neemuch",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA MOTORS",
-      "PartNumber": "269126515126",
-      "Description": "SHIFTER FORK 5TH/6TH G750",
-      "Location": "Raipur",
       "AvailableQty": 3
     },
     {
@@ -29828,7 +29828,7 @@
       "PartNumber": "269126519901",
       "Description": "BRASS PAD G600/750/950/1150",
       "Location": "Raipur",
-      "AvailableQty": 5162
+      "AvailableQty": 5156
     },
     {
       "Brand": "TATA MOTORS",
@@ -29891,7 +29891,7 @@
       "PartNumber": "269126706003",
       "Description": "SELECTOR & SHIFTER LEVER BS2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -30262,7 +30262,7 @@
       "PartNumber": "269930100138",
       "Description": "ASSY. ACCELERATOR PEDAL COMP.",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -30724,7 +30724,7 @@
       "PartNumber": "271526203102",
       "Description": "DEEP GROOVE BALL BEARING (ANNULUS)",
       "Location": "Indore",
-      "AvailableQty": 12
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -30738,7 +30738,14 @@
       "PartNumber": "271526203104",
       "Description": "NEEDLE ROLLER AND CAGE ASSY-G1150 BS3/4/",
       "Location": "Raigarh",
-      "AvailableQty": 1
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "271526203104",
+      "Description": "NEEDLE ROLLER AND CAGE ASSY-G1150 BS3/4/",
+      "Location": "Indore",
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -31137,7 +31144,7 @@
       "PartNumber": "271526204604",
       "Description": "ENGAGING RING REVERSE 38T/51T SPD G1150",
       "Location": "Raipur",
-      "AvailableQty": 34
+      "AvailableQty": 32
     },
     {
       "Brand": "TATA MOTORS",
@@ -31172,7 +31179,7 @@
       "PartNumber": "271526204604",
       "Description": "ENGAGING RING REVERSE 38T/51T SPD G1150",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA MOTORS",
@@ -31375,7 +31382,7 @@
       "PartNumber": "271526204613",
       "Description": "SYNCHRO CONE CRW/1/2/3/4 SPD 51T G1150",
       "Location": "Raipur",
-      "AvailableQty": 39
+      "AvailableQty": 35
     },
     {
       "Brand": "TATA Motors",
@@ -31480,7 +31487,7 @@
       "PartNumber": "271526204622",
       "Description": "SYNCHRO RING (LOW RANGE) 63T/51T G1150",
       "Location": "Indore",
-      "AvailableQty": 6
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -31620,7 +31627,7 @@
       "PartNumber": "271526204635",
       "Description": "SHIFTER SLEEVE 1/2/3/4 SPD 51T G1150",
       "Location": "Raipur",
-      "AvailableQty": 51
+      "AvailableQty": 48
     },
     {
       "Brand": "TATA MOTORS",
@@ -31830,7 +31837,7 @@
       "PartNumber": "271526205406",
       "Description": "SUN GEAR 18T/28T G1150",
       "Location": "Indore",
-      "AvailableQty": 6
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -32033,7 +32040,7 @@
       "PartNumber": "271526207701",
       "Description": "SEALING RING (LUBRICATION PUMP)BS2/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 30
+      "AvailableQty": 24
     },
     {
       "Brand": "TATA MOTORS",
@@ -32054,7 +32061,7 @@
       "PartNumber": "271526207701",
       "Description": "SEALING RING (LUBRICATION PUMP)BS2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 126
+      "AvailableQty": 108
     },
     {
       "Brand": "TATA MOTORS",
@@ -32404,7 +32411,7 @@
       "PartNumber": "271526208615",
       "Description": "SPACER LOCK (SUN GEAR)",
       "Location": "Indore",
-      "AvailableQty": 32
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA Motors",
@@ -32495,7 +32502,7 @@
       "PartNumber": "271526208625",
       "Description": "SPACER BS6-PH2 AC",
       "Location": "Indore",
-      "AvailableQty": 37
+      "AvailableQty": 36
     },
     {
       "Brand": "TATA Motors",
@@ -32649,7 +32656,7 @@
       "PartNumber": "271526254601",
       "Description": "SYNCHRO RING DRIVE SHAFT 36T/51T G1150",
       "Location": "Raipur",
-      "AvailableQty": 61
+      "AvailableQty": 58
     },
     {
       "Brand": "TATA Motors",
@@ -32753,6 +32760,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "271526257915",
       "Description": "DRIVE SHAFT OD 22T/36T/10SPL/L309 G1150",
+      "Location": "Raigarh",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "271526257915",
+      "Description": "DRIVE SHAFT OD 22T/36T/10SPL/L309 G1150",
       "Location": "Indore",
       "AvailableQty": 3
     },
@@ -32789,7 +32803,7 @@
       "PartNumber": "271526305407",
       "Description": "GEAR 3RD/7TH SPD COUNTER SHAFT 24T G1150",
       "Location": "Indore",
-      "AvailableQty": 15
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA Motors",
@@ -32923,13 +32937,6 @@
       "Description": "PUMP PTO ASSY",
       "Location": "Indore",
       "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "271526403706",
-      "Description": "ADAPTOR PTO (INTERPUMP)",
-      "Location": "Raigarh",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -33230,7 +33237,7 @@
       "PartNumber": "271526517902",
       "Description": "SHIFTER SHAFT 1ST/2ND SPD G1150",
       "Location": "Indore",
-      "AvailableQty": 4
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -33349,7 +33356,7 @@
       "PartNumber": "271526517920",
       "Description": "SHIFTER SHAFT RANGE G1150",
       "Location": "Indore",
-      "AvailableQty": 12
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -33738,6 +33745,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "271526800182",
+      "Description": "TURNING TUBE ASSY BS6-PH2",
+      "Location": "Raigarh",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "271526800186",
       "Description": "TURNING TUBE ASSY BS6-PH2",
       "Location": "Raipur",
@@ -34119,7 +34133,7 @@
       "PartNumber": "271526909902",
       "Description": "OUTER ROTOR",
       "Location": "Raipur",
-      "AvailableQty": 12
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA MOTORS",
@@ -34167,6 +34181,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "272425000130",
       "Description": "ASSY. KIT 330DIA. COIL/CERAMIC CL",
+      "Location": "Raigarh",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "272425000130",
+      "Description": "ASSY. KIT 330DIA. COIL/CERAMIC CL",
       "Location": "Indore",
       "AvailableQty": 7
     },
@@ -34189,7 +34210,7 @@
       "PartNumber": "272425000158",
       "Description": "ASSY. CLUTCH DISC & COVER 190 DIA. BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 1
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -34286,6 +34307,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "272425103722",
       "Description": "CLUTCH HSG. RH-BOOSTER-G1150 BS3/4/6",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "272425103722",
+      "Description": "CLUTCH HSG. RH-BOOSTER-G1150 BS3/4/6",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -34357,7 +34385,7 @@
       "PartNumber": "272425200134",
       "Description": "CLUTCH DISC 380 DIA. BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 18
+      "AvailableQty": 15
     },
     {
       "Brand": "TATA Motors",
@@ -34497,21 +34525,21 @@
       "PartNumber": "272425200215",
       "Description": "CLUTCH DISC 380 DIA. BS2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 39
+      "AvailableQty": 33
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "272425200215",
       "Description": "CLUTCH DISC 380 DIA. BS2/3/4/6",
       "Location": "Neemuch",
-      "AvailableQty": 3
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "272425200215",
       "Description": "CLUTCH DISC 380 DIA. BS2/3/4/6",
       "Location": "Khandwa",
-      "AvailableQty": 4
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -34519,6 +34547,13 @@
       "Description": "ASSY. CLUTCH DISC 280 DIA. BS2/3/4/6",
       "Location": "Raipur",
       "AvailableQty": 4
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "272425200216",
+      "Description": "ASSY. CLUTCH DISC 280 DIA. BS2/3/4/6",
+      "Location": "Jabalpur",
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -34658,7 +34693,7 @@
       "PartNumber": "272425200267",
       "Description": "CLUTCH DISC ASSY DIA 380 BS6-PH2",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA Motors",
@@ -34749,7 +34784,7 @@
       "PartNumber": "272425200285",
       "Description": "CLUTCH DISC ASSY DIA 330",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -34924,7 +34959,7 @@
       "PartNumber": "272425400147",
       "Description": "RELEASE LEVER SERVICE KIT BS1/2/3/4",
       "Location": "Jagdalpur",
-      "AvailableQty": 2
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA MOTORS",
@@ -35071,7 +35106,7 @@
       "PartNumber": "272425400215",
       "Description": "CLUTCH COVER 380 DIA. BS2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -35295,7 +35330,7 @@
       "PartNumber": "272425408602",
       "Description": "CLUTCH COLLECTOR RING BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 37
+      "AvailableQty": 35
     },
     {
       "Brand": "TATA Motors",
@@ -35512,14 +35547,14 @@
       "PartNumber": "272425600201",
       "Description": "ASSY. CLUTCH RELEASE BEARING BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 32
+      "AvailableQty": 27
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "272425600201",
       "Description": "ASSY. CLUTCH RELEASE BEARING BS3/4",
       "Location": "Indore",
-      "AvailableQty": 10
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA MOTORS",
@@ -35848,7 +35883,7 @@
       "PartNumber": "272425605123",
       "Description": "CLUTCH RELEASE FORK (RATIO -2) BS3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 24
+      "AvailableQty": 21
     },
     {
       "Brand": "TATA MOTORS",
@@ -35869,14 +35904,14 @@
       "PartNumber": "272425605123",
       "Description": "CLUTCH RELEASE FORK (RATIO -2) BS3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 25
+      "AvailableQty": 26
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "272425605123",
       "Description": "CLUTCH RELEASE FORK (RATIO -2) BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 53
+      "AvailableQty": 51
     },
     {
       "Brand": "TATA MOTORS",
@@ -35953,7 +35988,7 @@
       "PartNumber": "272425606705",
       "Description": "BALL PIN (ADJUSTER TYPE) BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 38
+      "AvailableQty": 28
     },
     {
       "Brand": "TATA MOTORS",
@@ -36737,7 +36772,7 @@
       "PartNumber": "272635707919",
       "Description": "REAR AXLE SHAFT L1038/SPL37/T38 RA110",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -37080,7 +37115,7 @@
       "PartNumber": "272735606703",
       "Description": "HUB MOUNTING PIN.",
       "Location": "Raipur",
-      "AvailableQty": 40
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -37290,7 +37325,7 @@
       "PartNumber": "273235300131",
       "Description": "CROWN PINION 41/7 RA109/RA109SRT RWD",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -37360,7 +37395,7 @@
       "PartNumber": "273235300214",
       "Description": "ASSY. COUP. FLANGE-150 DIA. SERR. BS1- 4",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 19
     },
     {
       "Brand": "TATA Motors",
@@ -37465,7 +37500,7 @@
       "PartNumber": "273235300302",
       "Description": "CROWN PINION 39/8 RA109 SRT RWD BS6-PH2",
       "Location": "Raipur",
-      "AvailableQty": 24
+      "AvailableQty": 23
     },
     {
       "Brand": "TATA Motors",
@@ -37479,7 +37514,7 @@
       "PartNumber": "273235300302",
       "Description": "CROWN PINION 39/8 RA109 SRT RWD BS6-PH2",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -37493,7 +37528,7 @@
       "PartNumber": "273235305113",
       "Description": "DIFF. SPIDER(LOCKABLE SPH WASHER) BS1-4",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -37948,7 +37983,7 @@
       "PartNumber": "273935120101",
       "Description": "ASSY. OIL PUMP BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 7
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -38102,7 +38137,7 @@
       "PartNumber": "273935307718",
       "Description": "OIL SEAL (90X110X8)",
       "Location": "Raipur",
-      "AvailableQty": 33
+      "AvailableQty": 32
     },
     {
       "Brand": "TATA Motors",
@@ -38823,14 +38858,14 @@
       "PartNumber": "275429100106",
       "Description": "CLUTCH SLAVE CYLINDER BS1/2/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 6
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "275429100106",
       "Description": "CLUTCH SLAVE CYLINDER BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -38964,6 +38999,13 @@
       "Description": "COUPLING",
       "Location": "Indore",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "276325200105",
+      "Description": "CLUTCH DISC 310 DIA.(REINF) CK BS1/2/3/4",
+      "Location": "Raigarh",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -39775,7 +39817,7 @@
       "PartNumber": "278054209938",
       "Description": "SPEED SENSOR 12V/24V (8 PULSES) BS1-4",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -39824,7 +39866,7 @@
       "PartNumber": "278054504902",
       "Description": "COMBINATION SWITCH RH",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -40153,7 +40195,7 @@
       "PartNumber": "278244400103",
       "Description": "PLASTIC HYDRAULIC RESERVOIR",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -40685,7 +40727,7 @@
       "PartNumber": "278601993402",
       "Description": "BUSHING BS4",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA MOTORS",
@@ -40734,7 +40776,7 @@
       "PartNumber": "278601995304",
       "Description": "CYLINDER HEAD GASKET 6BT BS3",
       "Location": "Raigarh",
-      "AvailableQty": 7
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA MOTORS",
@@ -40825,7 +40867,7 @@
       "PartNumber": "278601995306",
       "Description": "GASKET CYLINDER HEAD ISBE5.9 BS4",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 41
     },
     {
       "Brand": "TATA MOTORS",
@@ -40853,7 +40895,7 @@
       "PartNumber": "278601995315",
       "Description": "GASKET CYLINDER HEAD BS6-PH2",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -41147,7 +41189,7 @@
       "PartNumber": "278601999807",
       "Description": "TUBE DIPSTICK BS1/2/3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 4
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -41294,7 +41336,7 @@
       "PartNumber": "278601999915",
       "Description": "PLUG EXPANSION BS4",
       "Location": "Raipur",
-      "AvailableQty": 123
+      "AvailableQty": 113
     },
     {
       "Brand": "TATA Motors",
@@ -41539,7 +41581,7 @@
       "PartNumber": "278603990126",
       "Description": "BELT V RIBBED - 5.9L BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 16
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -41623,7 +41665,7 @@
       "PartNumber": "278603990153",
       "Description": "SET-PISTON RING STD (SET OF 6) 6BT BS3",
       "Location": "Indore",
-      "AvailableQty": 13
+      "AvailableQty": 12
     },
     {
       "Brand": "TATA Motors",
@@ -41854,7 +41896,7 @@
       "PartNumber": "278603993401",
       "Description": "BUSHING BS1/2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 22
+      "AvailableQty": 16
     },
     {
       "Brand": "TATA Motors",
@@ -41869,13 +41911,6 @@
       "Description": "COVER REAR BS1/2/3/4",
       "Location": "Raipur",
       "AvailableQty": 5
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278603994702",
-      "Description": "COVER REAR BS1/2/3/4",
-      "Location": "Indore",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -41945,7 +41980,7 @@
       "PartNumber": "278603997702",
       "Description": "SEAL OIL BS1/2/3/4",
       "Location": "Jagdalpur",
-      "AvailableQty": 7
+      "AvailableQty": 17
     },
     {
       "Brand": "TATA Motors",
@@ -41995,13 +42030,6 @@
       "Description": "SCREW CONNECTING ROD CAP",
       "Location": "Raigarh",
       "AvailableQty": 19
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278603998002",
-      "Description": "SCREW CONNECTING ROD CAP",
-      "Location": "Indore",
-      "AvailableQty": 27
     },
     {
       "Brand": "TATA Motors",
@@ -42568,7 +42596,7 @@
       "PartNumber": "278605997902",
       "Description": "CAMSHAFT ISBe5.9 BS1/3/4",
       "Location": "Raipur",
-      "AvailableQty": 34
+      "AvailableQty": 33
     },
     {
       "Brand": "TATA MOTORS",
@@ -42589,7 +42617,7 @@
       "PartNumber": "278605997902",
       "Description": "CAMSHAFT ISBe5.9 BS1/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
@@ -42690,13 +42718,6 @@
       "AvailableQty": 2
     },
     {
-      "Brand": "TATA Motors",
-      "PartNumber": "278605999833",
-      "Description": "GASKET INTEGRATED WIRING BS6",
-      "Location": "Indore",
-      "AvailableQty": 1
-    },
-    {
       "Brand": "TATA MOTORS",
       "PartNumber": "278605999901",
       "Description": "GASKET PUSH ROD COVER BS1/2/3/4",
@@ -42750,7 +42771,7 @@
       "PartNumber": "278605999902",
       "Description": "COVER PUSH ROD BS1/2/3",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -42765,13 +42786,6 @@
       "Description": "SCREW HEX FLANGE HEAD",
       "Location": "Raipur",
       "AvailableQty": 73
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278605999905",
-      "Description": "SCREW HEX FLANGE HEAD",
-      "Location": "Indore",
-      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -43142,7 +43156,7 @@
       "PartNumber": "278605999970",
       "Description": "COLLECT VALVE BS1/3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 2399
+      "AvailableQty": 2351
     },
     {
       "Brand": "TATA Motors",
@@ -43261,7 +43275,7 @@
       "PartNumber": "278605999979",
       "Description": "ROD PUSH BS1/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 6
+      "AvailableQty": 24
     },
     {
       "Brand": "TATA Motors",
@@ -43345,7 +43359,7 @@
       "PartNumber": "278607989916",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS1/2/3",
       "Location": "Raipur",
-      "AvailableQty": 51
+      "AvailableQty": 27
     },
     {
       "Brand": "TATA MOTORS",
@@ -43443,14 +43457,14 @@
       "PartNumber": "278607989928",
       "Description": "GEAR FLYWHEEL RING ISBe B5.9 BS1/2/3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 14
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "278607989928",
       "Description": "GEAR FLYWHEEL RING ISBe B5.9 BS1/2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 9
+      "AvailableQty": 37
     },
     {
       "Brand": "TATA Motors",
@@ -43541,7 +43555,7 @@
       "PartNumber": "278607989967",
       "Description": "FUEL FILTER BS3",
       "Location": "Indore",
-      "AvailableQty": 280
+      "AvailableQty": 264
     },
     {
       "Brand": "TATA MOTORS",
@@ -43878,6 +43892,13 @@
       "Description": "TUBE FUEL SUPPLY",
       "Location": "Raipur",
       "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "278607996953",
+      "Description": "TUBE FUEL SUPPLY",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -44471,13 +44492,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "278609119001",
       "Description": "VALVE AASY",
-      "Location": "Raipur",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278609119001",
-      "Description": "VALVE AASY",
       "Location": "Raigarh",
       "AvailableQty": 2
     },
@@ -44493,7 +44507,7 @@
       "PartNumber": "278609119904",
       "Description": "FUEL FILTER ELEMENT SPINON BS1/2/3",
       "Location": "Raipur",
-      "AvailableQty": 196
+      "AvailableQty": 172
     },
     {
       "Brand": "TATA Motors",
@@ -44528,7 +44542,7 @@
       "PartNumber": "278609119909",
       "Description": "FUEL FILTER (FWS) ELEMENT SPINON BS1/2/3",
       "Location": "Raipur",
-      "AvailableQty": 42
+      "AvailableQty": 18
     },
     {
       "Brand": "TATA Motors",
@@ -44570,7 +44584,7 @@
       "PartNumber": "278609119910",
       "Description": "FUEL FILTER ELEMENT BS4/6",
       "Location": "Raipur",
-      "AvailableQty": 193
+      "AvailableQty": 191
     },
     {
       "Brand": "TATA Motors",
@@ -44598,7 +44612,7 @@
       "PartNumber": "278609119910",
       "Description": "FUEL FILTER ELEMENT BS4/6",
       "Location": "Indore",
-      "AvailableQty": 283
+      "AvailableQty": 276
     },
     {
       "Brand": "TATA Motors",
@@ -44696,7 +44710,7 @@
       "PartNumber": "278609119916",
       "Description": "ASSY. PRIMING PUMP WITH HEAD BS4/6",
       "Location": "Indore",
-      "AvailableQty": 7
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -45165,7 +45179,7 @@
       "PartNumber": "278609139908",
       "Description": "AIR FILTER PRIMARY ELEMENT BS1/2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 275
+      "AvailableQty": 270
     },
     {
       "Brand": "TATA Motors",
@@ -45236,6 +45250,13 @@
       "Description": "AIR FILTER ELEMENT-PRIMARY BS1/2/3/4",
       "Location": "Indore",
       "AvailableQty": 17
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "278609139910",
+      "Description": "AIR FILTER ELEMENT-PRIMARY BS1/2/3/4",
+      "Location": "Neemuch",
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
@@ -45361,7 +45382,7 @@
       "PartNumber": "278609139935",
       "Description": "AIR FILTER ELEMENT SAFETY BS3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -45369,6 +45390,13 @@
       "Description": "AIR FILTER ELEMENT SAFETY BS3/4/6",
       "Location": "Korba",
       "AvailableQty": 4
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "278609139935",
+      "Description": "AIR FILTER ELEMENT SAFETY BS3/4/6",
+      "Location": "Raigarh",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -45417,7 +45445,7 @@
       "PartNumber": "278609139936",
       "Description": "AIR FILTER PRIMARY ELEMENT BS1/2/3/4/6",
       "Location": "Indore",
-      "AvailableQty": 90
+      "AvailableQty": 102
     },
     {
       "Brand": "TATA Motors",
@@ -45508,7 +45536,7 @@
       "PartNumber": "278609140217",
       "Description": "ASSY.PRE CLEANER-PLASTIC",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -45529,7 +45557,7 @@
       "PartNumber": "278609140234",
       "Description": "ASSY. COVER TOP BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 4
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -45613,7 +45641,7 @@
       "PartNumber": "278609990141",
       "Description": "FUEL FILTER SPINON BS4",
       "Location": "Raipur",
-      "AvailableQty": 63
+      "AvailableQty": 62
     },
     {
       "Brand": "TATA MOTORS",
@@ -45648,7 +45676,7 @@
       "PartNumber": "278609990141",
       "Description": "FUEL FILTER SPINON BS4",
       "Location": "Indore",
-      "AvailableQty": 333
+      "AvailableQty": 326
     },
     {
       "Brand": "TATA MOTORS",
@@ -45718,7 +45746,7 @@
       "PartNumber": "278609999822",
       "Description": "FUEL FILTER ELEMENT BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 149
+      "AvailableQty": 147
     },
     {
       "Brand": "TATA Motors",
@@ -45746,7 +45774,7 @@
       "PartNumber": "278609999822",
       "Description": "FUEL FILTER ELEMENT BS3/4",
       "Location": "Indore",
-      "AvailableQty": 298
+      "AvailableQty": 294
     },
     {
       "Brand": "TATA Motors",
@@ -45984,7 +46012,7 @@
       "PartNumber": "278609999951",
       "Description": "FUEL STRAINER BS1/2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 327
+      "AvailableQty": 312
     },
     {
       "Brand": "TATA MOTORS",
@@ -46005,7 +46033,7 @@
       "PartNumber": "278609999951",
       "Description": "FUEL STRAINER BS1/2/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 31
+      "AvailableQty": 181
     },
     {
       "Brand": "TATA MOTORS",
@@ -46019,14 +46047,14 @@
       "PartNumber": "278609999951",
       "Description": "FUEL STRAINER BS1/2/3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 24
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "278609999951",
       "Description": "FUEL STRAINER BS1/2/3/4",
       "Location": "Neemuch",
-      "AvailableQty": 7
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA MOTORS",
@@ -46138,7 +46166,7 @@
       "PartNumber": "278613990118",
       "Description": "TUBE CPR",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -46655,13 +46683,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "278614119917",
       "Description": "SENSOR VENTED FILTER BS4",
-      "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278614119917",
-      "Description": "SENSOR VENTED FILTER BS4",
       "Location": "Jagdalpur",
       "AvailableQty": 1
     },
@@ -46761,7 +46782,7 @@
       "PartNumber": "278614605802",
       "Description": "HOSE HUMP BS1/2/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 10
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -46986,13 +47007,6 @@
       "Description": "GASKET EXHAUST MANIFOLD BS1/3/4",
       "Location": "Korba",
       "AvailableQty": 18
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278614995301",
-      "Description": "GASKET EXHAUST MANIFOLD BS1/3/4",
-      "Location": "Raigarh",
-      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -47440,21 +47454,21 @@
       "PartNumber": "278618139902",
       "Description": "OIL FILTER ELEMENT SPINON BS1/2/3/4",
       "Location": "Raigarh",
-      "AvailableQty": 16
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "278618139902",
       "Description": "OIL FILTER ELEMENT SPINON BS1/2/3/4",
       "Location": "Indore",
-      "AvailableQty": 90
+      "AvailableQty": 82
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "278618139902",
       "Description": "OIL FILTER ELEMENT SPINON BS1/2/3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 9
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -47846,7 +47860,7 @@
       "PartNumber": "278618999994",
       "Description": "OIL FILTER ELEMENT SPINON BS4",
       "Location": "Raipur",
-      "AvailableQty": 257
+      "AvailableQty": 256
     },
     {
       "Brand": "TATA MOTORS",
@@ -47881,7 +47895,7 @@
       "PartNumber": "278618999994",
       "Description": "OIL FILTER ELEMENT SPINON BS4",
       "Location": "Indore",
-      "AvailableQty": 295
+      "AvailableQty": 285
     },
     {
       "Brand": "TATA MOTORS",
@@ -48021,13 +48035,6 @@
       "PartNumber": "278620990201",
       "Description": "BELT V RIBBED BS4",
       "Location": "Khandwa",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278620990202",
-      "Description": "CONNECTION WATER INLET",
-      "Location": "Indore",
       "AvailableQty": 1
     },
     {
@@ -48200,13 +48207,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "278620999823",
-      "Description": "ADAPTER ENGINE VENT BS4",
-      "Location": "Indore",
-      "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "278620999825",
       "Description": "SUPPORT FAN? ISBe5.9 BS1-4",
       "Location": "Raipur",
@@ -48238,7 +48238,7 @@
       "PartNumber": "278620999828",
       "Description": "THERMOSTAT B5.9 BS3/BS4",
       "Location": "Raipur",
-      "AvailableQty": 144
+      "AvailableQty": 142
     },
     {
       "Brand": "TATA Motors",
@@ -48351,13 +48351,6 @@
       "Description": "PULLEY FAN BS1/2/3/4",
       "Location": "Raigarh",
       "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "278620999903",
-      "Description": "PULLEY FAN BS1/2/3/4",
-      "Location": "Indore",
-      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -48809,6 +48802,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "278650105822",
+      "Description": "RUBBER HOSE",
+      "Location": "Indore",
+      "AvailableQty": 20
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "278650105829",
       "Description": "HOSE (RADIATOR BOTTOM TANK) 1510CNG",
       "Location": "Raipur",
@@ -49225,7 +49225,7 @@
       "PartNumber": "278650120325",
       "Description": "SET 6LDAT+REDUCER HOSE BS2/3/4",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -49554,7 +49554,7 @@
       "PartNumber": "278801155303",
       "Description": "GASKET - CYLINDER HEAD (1.8 THK) ACE/MAG",
       "Location": "Jabalpur",
-      "AvailableQty": 6
+      "AvailableQty": 16
     },
     {
       "Brand": "TATA MOTORS",
@@ -49716,6 +49716,13 @@
       "Description": "IDLER ASSY BS6",
       "Location": "Neemuch",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "278807140101",
+      "Description": "ASSY. FUEL PR LINES 1 & 2 W/CLMP BS2/3/4",
+      "Location": "Jabalpur",
+      "AvailableQty": 18
     },
     {
       "Brand": "TATA Motors",
@@ -50048,6 +50055,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "278903150103",
+      "Description": "ASSY.CONNECTING ROD WITH BUSH",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "278903990127",
       "Description": "SET CON ROD BUSH-NORMAL",
       "Location": "Jabalpur",
@@ -50272,6 +50286,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "278915400101",
+      "Description": "ASSY. T MAP SENSOR BS3/4",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "278916102007",
       "Description": "SENSOR EXHAUST TEMPERATURE BS6",
       "Location": "Jabalpur",
@@ -50318,6 +50339,13 @@
       "Description": "GASKET-OIL FILTER ADAPTOR BS4",
       "Location": "Raipur",
       "AvailableQty": 120
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "278920100109",
+      "Description": "WATER PUMP ASSY BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -50475,6 +50503,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "279001150113",
+      "Description": "ASSY. CAP (FOR CYL.HEAD COVER) BS1/2/3/4",
+      "Location": "Jabalpur",
+      "AvailableQty": 24
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "279001155308",
       "Description": "GASKET (FOR CYL.HEAD COVER )",
       "Location": "Jabalpur",
@@ -50541,7 +50576,7 @@
       "PartNumber": "279005110103",
       "Description": "ASSYIDLER-FOR TIMING BELT",
       "Location": "Jabalpur",
-      "AvailableQty": 2
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -50653,7 +50688,7 @@
       "PartNumber": "279018130101",
       "Description": "ASSY.OIL FILTER ACE gold",
       "Location": "Jabalpur",
-      "AvailableQty": 2
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -50702,7 +50737,7 @@
       "PartNumber": "279020120102",
       "Description": "ASSY THERMOSTAT-82 DEGSOT",
       "Location": "Jabalpur",
-      "AvailableQty": 12
+      "AvailableQty": 42
     },
     {
       "Brand": "TATA Motors",
@@ -51101,7 +51136,7 @@
       "PartNumber": "280924200102",
       "Description": "ASSY. BRACKET (ENG. MTG. RR -TOP) BS1- 4",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -54054,13 +54089,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "28417510010135",
       "Description": "ASSY.CENTRE FLAP WELDED + CED BS1/2/3/4",
-      "Location": "Raipur",
-      "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "28417510010135",
-      "Description": "ASSY.CENTRE FLAP WELDED + CED BS1/2/3/4",
       "Location": "Jagdalpur",
       "AvailableQty": 1
     },
@@ -54175,6 +54203,13 @@
       "Description": "ASSY. BRACKET RH (REAR MTG.)",
       "Location": "Indore",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "284354209915",
+      "Description": "VEHICLE SPEED SENSOR (FACELIFT)",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -55728,7 +55763,7 @@
       "PartNumber": "284633407801",
       "Description": "HUB SEAL 6.5T P2 AXLE BS3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 26
+      "AvailableQty": 22
     },
     {
       "Brand": "TATA Motors",
@@ -55799,6 +55834,13 @@
       "Description": "ASSY. BALL JOINT LH",
       "Location": "Raipur",
       "AvailableQty": 12
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "284633800131",
+      "Description": "ASSY. TIE ROD BS3/4",
+      "Location": "Raipur",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -56476,7 +56518,7 @@
       "Brand": "TATA Motors",
       "PartNumber": "284647100101",
       "Description": "ASSY. FUEL TANK COMPLETE (400 LTR) BS1-4",
-      "Location": "Raipur",
+      "Location": "Raigarh",
       "AvailableQty": 1
     },
     {
@@ -57160,6 +57202,20 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "285126200115",
+      "Description": "KIT-SYNCHRO (1/2 SPD) W/O CONE BS2/3/4",
+      "Location": "Jabalpur",
+      "AvailableQty": 7
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "285126200192",
+      "Description": "COVER ASSY WITH BUSH REAR",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "285126203106",
       "Description": "NEEDLE ROLLER BEARING (2ND/3RD GEAR) BS6",
       "Location": "Jabalpur",
@@ -57310,7 +57366,7 @@
       "PartNumber": "285126205470",
       "Description": "GEAR 1ST SPEED BS6",
       "Location": "Jabalpur",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -57387,7 +57443,7 @@
       "PartNumber": "285126257701",
       "Description": "OIL SEAL (INPUT SHAFT)",
       "Location": "Jabalpur",
-      "AvailableQty": 94
+      "AvailableQty": 93
     },
     {
       "Brand": "TATA Motors",
@@ -57402,6 +57458,13 @@
       "Description": "ASSY. DRIVE SHAFT(RAT 9.19) BS2/3/4",
       "Location": "Jabalpur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "285126257910",
+      "Description": "DRIVE SHAFT BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -57527,7 +57590,7 @@
       "PartNumber": "285126700112",
       "Description": "ASSY. TOP COVER BS2/3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 40
+      "AvailableQty": 34
     },
     {
       "Brand": "TATA Motors",
@@ -58668,7 +58731,7 @@
       "PartNumber": "285526253705",
       "Description": "COVER",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -59179,7 +59242,14 @@
       "PartNumber": "285526519901",
       "Description": "BRASS PAD",
       "Location": "Indore",
-      "AvailableQty": 20
+      "AvailableQty": 30
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "285526519901",
+      "Description": "BRASS PAD",
+      "Location": "Jabalpur",
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA Motors",
@@ -59736,10 +59806,17 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "286403151602",
+      "Description": "CONNECTING ROD ASSY FACTURED WITH BUSH",
+      "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "286409130106",
       "Description": "ASSY. AIR FILTER W/SEALING PLG BS1/3/4/6",
       "Location": "Jabalpur",
-      "AvailableQty": 2
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -59802,7 +59879,7 @@
       "PartNumber": "286450100119",
       "Description": "ASSY. AUXILLARY TANK BS1/3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 8
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -60404,7 +60481,7 @@
       "PartNumber": "287042103707",
       "Description": "BRAKE DISC-4X2-VENTILATED",
       "Location": "Jabalpur",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -60734,13 +60811,6 @@
       "Description": "V-ROD MTG. BKT ON FRAME-TML SUSPENSION",
       "Location": "Raipur",
       "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "288032403722",
-      "Description": "GUIDE PLATE-TML SUSPENSION",
-      "Location": "Indore",
-      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -61881,7 +61951,7 @@
       "PartNumber": "288547700101",
       "Description": "ASSY. HEAD FOR FUEL FILTER BS3/4",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -61909,7 +61979,7 @@
       "PartNumber": "288547700105",
       "Description": "FUEL FILTER (FWS) ELEMENT BS3/4",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA MOTORS",
@@ -63092,7 +63162,7 @@
       "PartNumber": "3129910260",
       "Description": "DOWEL PIN",
       "Location": "Indore",
-      "AvailableQty": 157
+      "AvailableQty": 107
     },
     {
       "Brand": "TATA Motors",
@@ -63834,7 +63904,7 @@
       "PartNumber": "4030816",
       "Description": "HOLSET-4030816-CHRA-HX35W",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 9
     },
     {
       "Brand": "HOLSET",
@@ -63855,7 +63925,7 @@
       "PartNumber": "4031578",
       "Description": "HOLSET-4031578-Repair Kit-HX40",
       "Location": "Raipur",
-      "AvailableQty": 28
+      "AvailableQty": 18
     },
     {
       "Brand": "HOLSET",
@@ -63883,7 +63953,7 @@
       "PartNumber": "4032104",
       "Description": "HOLSET-4032104-CHRA-HX35",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "HOLSET",
@@ -64380,7 +64450,7 @@
       "PartNumber": "410630100107",
       "Description": "ACCELERATOR PEDAL ASSY BS6 PH2",
       "Location": "Indore",
-      "AvailableQty": 15
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -64388,6 +64458,13 @@
       "Description": "RUBBER BLOCK FRONT BS6",
       "Location": "Raipur",
       "AvailableQty": 16
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "410632107703",
+      "Description": "RUBBER BLOCK FRONT BS6",
+      "Location": "Jagdalpur",
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -64506,7 +64583,7 @@
       "PartNumber": "4354670-RX",
       "Description": "CCC-4354670-RX-RECON MODULE,ELECTRONIC CONTROL-573715990116",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 9
     },
     {
       "Brand": "CCC",
@@ -64730,7 +64807,7 @@
       "PartNumber": "500632107501",
       "Description": "BUSH ANTI-ROLL BAR (ON AXLE)",
       "Location": "Raipur",
-      "AvailableQty": 58
+      "AvailableQty": 46
     },
     {
       "Brand": "TATA Motors",
@@ -64752,20 +64829,6 @@
       "Description": "ASSY. SHOCK ABSORBER FRONT BS3/4",
       "Location": "Indore",
       "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "500632300108",
-      "Description": "BUSH ASSY BS6-PH2 AC",
-      "Location": "Raipur",
-      "AvailableQty": 5
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "500632300109",
-      "Description": "BUSH ASSY BS6-PH2 AC",
-      "Location": "Raipur",
-      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -65241,7 +65304,7 @@
       "PartNumber": "500754709901",
       "Description": "SPEED SENSOR BS3/4",
       "Location": "Indore",
-      "AvailableQty": 42
+      "AvailableQty": 41
     },
     {
       "Brand": "TATA Motors",
@@ -66494,7 +66557,7 @@
       "PartNumber": "502830100106",
       "Description": "ASSY. ACCELERATOR PULL CABLE 3269MM BS3",
       "Location": "Raipur",
-      "AvailableQty": 63
+      "AvailableQty": 59
     },
     {
       "Brand": "TATA Motors",
@@ -66515,7 +66578,7 @@
       "PartNumber": "502830100106",
       "Description": "ASSY. ACCELERATOR PULL CABLE 3269MM BS3",
       "Location": "Indore",
-      "AvailableQty": 16
+      "AvailableQty": 17
     },
     {
       "Brand": "TATA Motors",
@@ -66634,13 +66697,6 @@
       "PartNumber": "503029100164",
       "Description": "CLUTCH MASTER CYL. 25.4 DIA BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "503029100164",
-      "Description": "CLUTCH MASTER CYL. 25.4 DIA BS3/4",
-      "Location": "Indore",
       "AvailableQty": 2
     },
     {
@@ -66690,21 +66746,21 @@
       "PartNumber": "503030100108",
       "Description": "ACCELERATOR PEDAL MODULE BS4/6",
       "Location": "Raigarh",
-      "AvailableQty": 12
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "503030100108",
       "Description": "ACCELERATOR PEDAL MODULE BS4/6",
       "Location": "Indore",
-      "AvailableQty": 29
+      "AvailableQty": 24
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "503030100108",
       "Description": "ACCELERATOR PEDAL MODULE BS4/6",
       "Location": "Neemuch",
-      "AvailableQty": 2
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -66886,7 +66942,7 @@
       "PartNumber": "503042303405",
       "Description": "BI-METAL BUSH",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -67467,7 +67523,7 @@
       "PartNumber": "503940110106",
       "Description": "WHEEL RIM ASSY BS6-PH2",
       "Location": "Bilaspur",
-      "AvailableQty": 31
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -67664,6 +67720,13 @@
       "Description": "RETURN PIPE ASSY ENGINE TO FUEL TANK",
       "Location": "Indore",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "503947600145",
+      "Description": "SUCTION PIPE ASSY FILTER TO ENGINE",
+      "Location": "Raigarh",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -68538,14 +68601,14 @@
       "PartNumber": "505324200103",
       "Description": "RUBBER MOUNT REAR BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 14
+      "AvailableQty": 12
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "505324200103",
       "Description": "RUBBER MOUNT REAR BS3/4",
       "Location": "Indore",
-      "AvailableQty": 6
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -68843,13 +68906,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "506429300102",
-      "Description": "ASSY. CLUTCH MASTER CYLINDER BS3/4/6",
-      "Location": "Raigarh",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "506429300105",
       "Description": "MINOR KIT-MASTER CYLINDER",
       "Location": "Raipur",
@@ -68965,7 +69021,7 @@
       "PartNumber": "506633900183",
       "Description": "QUICK RELEASE VALVE ASSLY LH",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -69438,13 +69494,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "507949200133",
-      "Description": "PRESSURE LINE;SM TO DM BS6",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "507949200137",
       "Description": "DEF TANK - FILTER NECK BS6",
       "Location": "Raipur",
@@ -69798,7 +69847,7 @@
       "PartNumber": "508441300102",
       "Description": "BRACKET ASSY CENTER BRG MTG BS6",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -69960,6 +70009,13 @@
       "Description": "FUEL LEVEL SENSOR BS6",
       "Location": "Raipur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "508824200101",
+      "Description": "REAR MOUNT",
+      "Location": "Indore",
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -70582,7 +70638,7 @@
       "PartNumber": "515842308202",
       "Description": "ANCHOR BRACKET RH BS6-PH2",
       "Location": "Indore",
-      "AvailableQty": 23
+      "AvailableQty": 18
     },
     {
       "Brand": "TATA Motors",
@@ -70879,13 +70935,6 @@
       "AvailableQty": 1
     },
     {
-      "Brand": "TATA Motors",
-      "PartNumber": "51847510M10118",
-      "Description": "CENTER FLAP ASSY INNER BS6-PH2",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
       "Brand": "CCC",
       "PartNumber": "5299833",
       "Description": "CCC-5299833-HOSE,DIAGNOSTIC TEST",
@@ -70974,7 +71023,7 @@
       "PartNumber": "5313CKS-SD",
       "Description": "TN-5313CKS-SD-HARVESTER 102MM - EII",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - CTOH",
@@ -71009,7 +71058,7 @@
       "PartNumber": "5313MOLYPLUS-SD",
       "Description": "TN-5313MOLYPLUS-SD-HARVESTER EURO II",
       "Location": "Raigarh",
-      "AvailableQty": 6
+      "AvailableQty": 7
     },
     {
       "Brand": "DRiV - CTOH",
@@ -71149,7 +71198,7 @@
       "PartNumber": "5327CKS-SD",
       "Description": "TN-5327CKS-SD-HARVESTOR III -102MM",
       "Location": "Raipur",
-      "AvailableQty": 108
+      "AvailableQty": 107
     },
     {
       "Brand": "DRiV - CTOH",
@@ -71261,7 +71310,7 @@
       "PartNumber": "5328CKS-SD",
       "Description": "TN-5328CKS-SD-HARVESTOR III -102MM",
       "Location": "Raigarh",
-      "AvailableQty": 27
+      "AvailableQty": 28
     },
     {
       "Brand": "DRiV - CTOH",
@@ -71429,7 +71478,7 @@
       "PartNumber": "5331PLATINUMPWR-SD",
       "Description": "TN-5331PLATINUMPWR-SD-TATA CUMMINS 6BT EURO IV (PVD)",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - CTOH",
@@ -71755,13 +71804,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "550654904901",
-      "Description": "DC TO DC CONVERTER BS1/2/3/4/6",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "550715149904",
       "Description": "SOLENOID SWITCH ASSEMBLY",
       "Location": "Indore",
@@ -71780,13 +71822,6 @@
       "Description": "497 FRONT RH ENGINE RUBBER MOUNT",
       "Location": "Jabalpur",
       "AvailableQty": 6
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "550724100130",
-      "Description": "RUBBER MTG FRONT-RH BS3/4/6",
-      "Location": "Raipur",
-      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -71821,7 +71856,7 @@
       "PartNumber": "550730100102",
       "Description": "ACCELERATOR MODULE BS3/4",
       "Location": "Indore",
-      "AvailableQty": 6
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -71890,22 +71925,8 @@
       "Brand": "TATA Motors",
       "PartNumber": "550732406708",
       "Description": "SPRING PIN (FOR RUBBER BUSH) BS3/4/6",
-      "Location": "Indore",
-      "AvailableQty": 9
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "550732406708",
-      "Description": "SPRING PIN (FOR RUBBER BUSH) BS3/4/6",
       "Location": "Jabalpur",
       "AvailableQty": 34
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "550732406709",
-      "Description": "SPRING PIN (FOR RUBBER BUSH) BS3/4/6",
-      "Location": "Indore",
-      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -72161,13 +72182,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "550754209932",
-      "Description": "AIR PRESSURE SENSOR BS1/2/3/4",
-      "Location": "Indore",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "550754244607",
       "Description": "MICRO RELAY 30A 24V WITH DIODE",
       "Location": "Raipur",
@@ -72283,7 +72297,7 @@
       "PartNumber": "550832200105",
       "Description": "ASSY. RUBBER BUSH 22 DIA. BS3/4",
       "Location": "Indore",
-      "AvailableQty": 35
+      "AvailableQty": 121
     },
     {
       "Brand": "TATA Motors",
@@ -72550,6 +72564,13 @@
       "Description": "SOLENOID VALVE BS1/2/3/4",
       "Location": "Raipur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "551947606802",
+      "Description": "VOSS ADAPTOR M12X1.5",
+      "Location": "Indore",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -73446,6 +73467,13 @@
       "Description": "KIT-BRAKE SPRING",
       "Location": "Jabalpur",
       "AvailableQty": 11
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "553747100121",
+      "Description": "FUEL MODULE ASSY BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -74362,7 +74390,7 @@
       "PartNumber": "5571GTP-SD",
       "Description": "TN-5571GTP-SD-MARUTI A STAR/ZEN ESTILO",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 4
     },
     {
       "Brand": "DRiV - LV",
@@ -74447,13 +74475,6 @@
       "Description": "HOLSET-5603508-CHRA-HE250WG",
       "Location": "Raipur",
       "AvailableQty": 1
-    },
-    {
-      "Brand": "HOLSET",
-      "PartNumber": "5603509",
-      "Description": "HOLSET-5603509-CHRA-HE250WG",
-      "Location": "Raipur",
-      "AvailableQty": 3
     },
     {
       "Brand": "HOLSET",
@@ -74768,7 +74789,7 @@
       "PartNumber": "570101999825",
       "Description": "COALESCER BREATHER CARTRIDGE BS6",
       "Location": "Raipur",
-      "AvailableQty": 45
+      "AvailableQty": 37
     },
     {
       "Brand": "TATA MOTORS",
@@ -74796,7 +74817,7 @@
       "PartNumber": "570101999825",
       "Description": "COALESCER BREATHER CARTRIDGE BS6",
       "Location": "Indore",
-      "AvailableQty": 240
+      "AvailableQty": 233
     },
     {
       "Brand": "TATA MOTORS",
@@ -75446,6 +75467,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "570107996945",
       "Description": "TUBE FUEL DRAIN BS6",
+      "Location": "Raigarh",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570107996945",
+      "Description": "TUBE FUEL DRAIN BS6",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -75594,14 +75622,14 @@
       "PartNumber": "570109110105",
       "Description": "FUEL WATER SEPARATOR HEAD ASSY BS6-PH2",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "570109110105",
       "Description": "FUEL WATER SEPARATOR HEAD ASSY BS6-PH2",
       "Location": "Raigarh",
-      "AvailableQty": 1
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -75629,14 +75657,14 @@
       "PartNumber": "570109110106",
       "Description": "KIT-FILTER ELEMENT BS6-PH2",
       "Location": "Raigarh",
-      "AvailableQty": 6
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "570109110106",
       "Description": "KIT-FILTER ELEMENT BS6-PH2",
       "Location": "Indore",
-      "AvailableQty": 67
+      "AvailableQty": 61
     },
     {
       "Brand": "TATA Motors",
@@ -75776,7 +75804,14 @@
       "PartNumber": "570109130227",
       "Description": "ASSY. AIR CLEANER BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570109130227",
+      "Description": "ASSY. AIR CLEANER BS3/4",
+      "Location": "Jagdalpur",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -76147,7 +76182,7 @@
       "PartNumber": "570109139907",
       "Description": "AIR FILTER ELEMENT (SECONDARY) BS6",
       "Location": "Indore",
-      "AvailableQty": 11
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -76189,21 +76224,21 @@
       "PartNumber": "570109139908",
       "Description": "AIR FILTER ELEMENT (PRIMARY) BS6",
       "Location": "Indore",
-      "AvailableQty": 39
+      "AvailableQty": 38
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "570109139908",
       "Description": "AIR FILTER ELEMENT (PRIMARY) BS6",
       "Location": "Neemuch",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "570109139910",
       "Description": "AIR FILTER PRIMARY ELEMENT BS6",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA Motors",
@@ -76224,7 +76259,7 @@
       "PartNumber": "570109139910",
       "Description": "AIR FILTER PRIMARY ELEMENT BS6",
       "Location": "Indore",
-      "AvailableQty": 29
+      "AvailableQty": 28
     },
     {
       "Brand": "TATA Motors",
@@ -76329,13 +76364,6 @@
       "PartNumber": "570109996905",
       "Description": "PIPE AIR TRANSFER BS6",
       "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "570109996905",
-      "Description": "PIPE AIR TRANSFER BS6",
-      "Location": "Indore",
       "AvailableQty": 2
     },
     {
@@ -76456,13 +76484,6 @@
       "Description": "COUPLING BODY BS6",
       "Location": "Indore",
       "AvailableQty": 7
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "570113990115",
-      "Description": "AIR COMPRESSOR BS6",
-      "Location": "Raipur",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -76865,13 +76886,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "570114999841",
-      "Description": "CONNECTION EXHAUST OUTLET BS6",
-      "Location": "Indore",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "570114999843",
       "Description": "CONNECTION EXHAUST OUTLET BS6",
       "Location": "Raipur",
@@ -76980,7 +76994,7 @@
       "PartNumber": "570115999818",
       "Description": "SWITCH PRESSURE BS6",
       "Location": "Indore",
-      "AvailableQty": 9
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -77008,7 +77022,7 @@
       "PartNumber": "570118990110",
       "Description": "DIPSTICK BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 13
+      "AvailableQty": 12
     },
     {
       "Brand": "TATA Motors",
@@ -77016,13 +77030,6 @@
       "Description": "LUBRICATING OIL PUMP",
       "Location": "Raipur",
       "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "570118990118",
-      "Description": "LUBRICATING OIL PUMP",
-      "Location": "Raigarh",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -77083,9 +77090,16 @@
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "570120990127",
-      "Description": "TM-570120990127-THERMOSTAT BS4-PG1",
+      "Description": "THERMOSTAT BS4",
       "Location": "Tata Motors - Raipur",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "570120990127",
+      "Description": "THERMOSTAT BS4",
+      "Location": "Raigarh",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -77106,7 +77120,7 @@
       "PartNumber": "570120990137",
       "Description": "FAN ENGINE BS4/6",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -77707,13 +77721,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "570601155309",
       "Description": "GASKET INJECTOR SEAL BS4",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "570601155309",
-      "Description": "GASKET INJECTOR SEAL BS4",
       "Location": "Indore",
       "AvailableQty": 8
     },
@@ -77933,6 +77940,13 @@
       "Description": "CRANKSHAFT REAR SEAL",
       "Location": "Indore",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570603107802",
+      "Description": "CRANKSHAFT REAR SEAL",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -78379,6 +78393,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "570607140101",
       "Description": "FUEL PRESSURE LINE (PUMP TO RAIL) BS4",
+      "Location": "Indore",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570607140101",
+      "Description": "FUEL PRESSURE LINE (PUMP TO RAIL) BS4",
       "Location": "Jabalpur",
       "AvailableQty": 10
     },
@@ -78653,7 +78674,7 @@
       "PartNumber": "570609110123",
       "Description": "FUEL FILTER ASSY (FINE FILTER 12 VOLT) B",
       "Location": "Jabalpur",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -78814,7 +78835,7 @@
       "PartNumber": "570614110112",
       "Description": "TUBE EGR (EX.MANIFOLD TO EGR VALVE BS4",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -79079,6 +79100,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "570615140109",
       "Description": "AUTO TENSIONER FOR 8PK BELT GATES",
+      "Location": "Indore",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570615140109",
+      "Description": "AUTO TENSIONER FOR 8PK BELT GATES",
       "Location": "Neemuch",
       "AvailableQty": 1
     },
@@ -79142,6 +79170,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "570616109901",
       "Description": "CRANK SPEED SENSOR BS4",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570616109901",
+      "Description": "CRANK SPEED SENSOR BS4",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -79192,7 +79227,7 @@
       "PartNumber": "570618130105",
       "Description": "OIL FILTER ASSY BS6",
       "Location": "Raipur",
-      "AvailableQty": 24
+      "AvailableQty": 22
     },
     {
       "Brand": "TATA Motors",
@@ -79213,7 +79248,7 @@
       "PartNumber": "570618130105",
       "Description": "OIL FILTER ASSY BS6",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA Motors",
@@ -79242,6 +79277,13 @@
       "Description": "OIL COOLER (WITH 570618170116)",
       "Location": "Indore",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "570618170117",
+      "Description": "OIL COOLER (WITH 570618170116)",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -79318,7 +79360,7 @@
       "PartNumber": "570620100104",
       "Description": "WATER PUMP ASSY 3.3L NGE BS-IV BS6",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -79500,7 +79542,7 @@
       "PartNumber": "570620140155",
       "Description": "FANDRIVE BS6",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -80316,6 +80358,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "570903115401",
+      "Description": "RING GEAR FLYWHEEL",
+      "Location": "Indore",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "570903120101",
       "Description": "SET MAIN BEARING UPPER/LOWER (NORMAL)",
       "Location": "Indore",
@@ -81075,7 +81124,7 @@
       "PartNumber": "570909129904",
       "Description": "FUEL FILTER ELEMENT W/O-RING 5L BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 8
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA MOTORS",
@@ -81124,7 +81173,7 @@
       "PartNumber": "570909129913",
       "Description": "FUEL FILTER ELEMENT W/O-RING 5L BS3/4/6",
       "Location": "Jabalpur",
-      "AvailableQty": 12
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -81208,7 +81257,7 @@
       "PartNumber": "570909130106",
       "Description": "ASSY. AIR FILTER ELEMENT (PRIMARY) BS3/4",
       "Location": "Indore",
-      "AvailableQty": 11
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -81579,7 +81628,7 @@
       "PartNumber": "570914115307",
       "Description": "GASKET EXH MANIFOLD TO TURBOCHARGER",
       "Location": "Indore",
-      "AvailableQty": 1
+      "AvailableQty": 17
     },
     {
       "Brand": "TATA Motors",
@@ -81824,7 +81873,7 @@
       "PartNumber": "570915400115",
       "Description": "TEMPERATURE SENSOR CATCON BS6",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -81908,7 +81957,7 @@
       "PartNumber": "570918130101",
       "Description": "OIL FILTER ELEMENT (SPINON) BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 12
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -82321,7 +82370,7 @@
       "PartNumber": "570950100346",
       "Description": "AUX WATER TANK ASSY BS6",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -82717,6 +82766,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "571003990189",
+      "Description": "SET-PISTON W/O RINGS GRADE A BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "571003990191",
       "Description": "SET-PISTON W/O RINGS GRADE C BS6",
       "Location": "Jabalpur",
@@ -82749,6 +82805,13 @@
       "Description": "ASSY. IDLER? BS3/4/6",
       "Location": "Jabalpur",
       "AvailableQty": 5
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "571005116302",
+      "Description": "TIMING BELT BS3/4/6",
+      "Location": "Jabalpur",
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA Motors",
@@ -83935,6 +83998,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "572403150104",
+      "Description": "CONNECTING ROD ASSY WITH BUSH",
+      "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "572403990107",
       "Description": "SET-MAIN BRGS HALF UPPER/LOWER BS6",
       "Location": "Jabalpur",
@@ -83966,7 +84036,7 @@
       "PartNumber": "572405116301",
       "Description": "TIMING BELT",
       "Location": "Jabalpur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -84292,6 +84362,20 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "573603120101",
+      "Description": "SET-MAIN BRG HALF UPPER/LOWER-NORMAL BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "573603150101",
+      "Description": "SET-CONNECTING ROD BEARING HALF NORMAL",
+      "Location": "Jabalpur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "573605107901",
       "Description": "CAMSHAFT",
       "Location": "Jabalpur",
@@ -84366,6 +84450,13 @@
       "Description": "POLY V-BELT BS6",
       "Location": "Jabalpur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "573615409901",
+      "Description": "GLOW PLUG BS6",
+      "Location": "Jabalpur",
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -85125,13 +85216,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "573714606805",
-      "Description": "PIPE ASSY IC TO AIR INTAKE ELBOW BS6",
-      "Location": "Indore",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "573714606906",
       "Description": "PIPE TC TO IC BS6",
       "Location": "Raipur",
@@ -85485,7 +85569,7 @@
       "PartNumber": "573715999811",
       "Description": "SENSOR POSITION BS6",
       "Location": "Indore",
-      "AvailableQty": 20
+      "AvailableQty": 19
     },
     {
       "Brand": "TATA Motors",
@@ -85583,7 +85667,7 @@
       "PartNumber": "573718999815",
       "Description": "CARTRIDGE LUBRICATION OIL FILTER BS6",
       "Location": "Raipur",
-      "AvailableQty": 186
+      "AvailableQty": 161
     },
     {
       "Brand": "TATA Motors",
@@ -85604,14 +85688,14 @@
       "PartNumber": "573718999815",
       "Description": "CARTRIDGE LUBRICATION OIL FILTER BS6",
       "Location": "Raigarh",
-      "AvailableQty": 31
+      "AvailableQty": 26
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "573718999815",
       "Description": "CARTRIDGE LUBRICATION OIL FILTER BS6",
       "Location": "Indore",
-      "AvailableQty": 286
+      "AvailableQty": 273
     },
     {
       "Brand": "TATA Motors",
@@ -85787,13 +85871,6 @@
       "Description": "BELT V RIBBED",
       "Location": "Neemuch",
       "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "573720996307",
-      "Description": "BELT V RIBBED BS6-PH2",
-      "Location": "Indore",
-      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -86598,7 +86675,7 @@
       "PartNumber": "580525200108",
       "Description": "CLUTCH DISC 430 DIA. BS3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 55
+      "AvailableQty": 54
     },
     {
       "Brand": "TATA MOTORS",
@@ -86843,7 +86920,7 @@
       "PartNumber": "580525600102",
       "Description": "CLUTCH RELEASE BRG - 430DIA - BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -86857,7 +86934,7 @@
       "PartNumber": "580525600102",
       "Description": "CLUTCH RELEASE BRG - 430DIA - BS3/4",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -86906,14 +86983,14 @@
       "PartNumber": "580525600111",
       "Description": "CLUTCH RELEASE BEARING ASSY BS6",
       "Location": "Raigarh",
-      "AvailableQty": 21
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "580525600111",
       "Description": "CLUTCH RELEASE BEARING ASSY BS6",
       "Location": "Indore",
-      "AvailableQty": 13
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -87109,7 +87186,7 @@
       "PartNumber": "581035107702",
       "Description": "OIL SEAL (68X88X13)",
       "Location": "Indore",
-      "AvailableQty": 10
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -87130,7 +87207,7 @@
       "PartNumber": "581035107902",
       "Description": "OUTPUT SHAFT FRONT TANDEM",
       "Location": "Indore",
-      "AvailableQty": 4
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -87200,7 +87277,7 @@
       "PartNumber": "581035300115",
       "Description": "CROWN PINION 41/6 RA109SRT FWD",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -87270,7 +87347,7 @@
       "PartNumber": "581035300127",
       "Description": "DIFFERENTIAL HOUSING ASSY BS6",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -87298,13 +87375,6 @@
       "PartNumber": "581035300185",
       "Description": "CROWN PINION 39/8 RA109 SRT FWD BS6-PH2",
       "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "581035300185",
-      "Description": "CROWN PINION 39/8 RA109 SRT FWD BS6-PH2",
-      "Location": "Indore",
       "AvailableQty": 2
     },
     {
@@ -87389,6 +87459,13 @@
       "PartNumber": "581035305104",
       "Description": "COVER (DROP GEAR HOUSING)",
       "Location": "Indore",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "581035305105",
+      "Description": "OUTPUT COVER",
+      "Location": "Raigarh",
       "AvailableQty": 3
     },
     {
@@ -87487,20 +87564,13 @@
       "PartNumber": "581035305425",
       "Description": "HELICAL GEAR 31/31 (INPUT AXIS) BS1-6",
       "Location": "Indore",
-      "AvailableQty": 9
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "581035305426",
       "Description": "HELICAL GEAR 31/31 (PINION AXIS) BS1-6",
       "Location": "Raipur",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "581035305426",
-      "Description": "HELICAL GEAR 31/31 (PINION AXIS) BS1-6",
-      "Location": "Indore",
       "AvailableQty": 3
     },
     {
@@ -87816,7 +87886,7 @@
       "PartNumber": "581035707904",
       "Description": "REAR AXLE SHAFT L1132/SPL37/T38 RA109SRT",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -87858,7 +87928,7 @@
       "PartNumber": "581035707908",
       "Description": "RA SHAFT L1063/SPL37/H10 RA109SRT",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -88432,7 +88502,7 @@
       "PartNumber": "582126204604",
       "Description": "SHIFTER SLEEVE 1/2/3/4 SPD 57T G950 & 5/",
       "Location": "Indore",
-      "AvailableQty": 15
+      "AvailableQty": 11
     },
     {
       "Brand": "TATA Motors",
@@ -88488,7 +88558,7 @@
       "PartNumber": "582126204609",
       "Description": "SYNCHRO CONE 5TH/6TH SPD 57T G950",
       "Location": "Indore",
-      "AvailableQty": 25
+      "AvailableQty": 21
     },
     {
       "Brand": "TATA Motors",
@@ -88551,7 +88621,7 @@
       "PartNumber": "582126209901",
       "Description": "CARRIER BS2/4",
       "Location": "Indore",
-      "AvailableQty": 8
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -88761,7 +88831,7 @@
       "PartNumber": "582935303113",
       "Description": "CYLINDRICAL ROLLER BEARING BS6",
       "Location": "Raipur",
-      "AvailableQty": 20
+      "AvailableQty": 18
     },
     {
       "Brand": "TATA Motors",
@@ -90648,13 +90718,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "585872502302",
-      "Description": "GLASS SIDE DOOR RH",
-      "Location": "Raipur",
-      "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "585872506314",
       "Description": "DOOR PRIMARY SEAL LH",
       "Location": "Raipur",
@@ -91484,7 +91547,7 @@
       "PartNumber": "6827-SD",
       "Description": "TN-6827-SD-S.CLAYTON 80MM 3RV",
       "Location": "Raipur",
-      "AvailableQty": 20
+      "AvailableQty": 15
     },
     {
       "Brand": "DRiV - LV",
@@ -92625,7 +92688,7 @@
       "PartNumber": "885403005737",
       "Description": "PISTON & RING KIT 5.6L ASHWAMEDH BS6",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -92674,7 +92737,7 @@
       "PartNumber": "885403022786",
       "Description": "PR-KIT 6BT BS3 PISTON AND PISTON RING",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
@@ -93182,13 +93245,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "885403782525",
-      "Description": "SET THRUST WASHER OS2 697",
-      "Location": "Raipur",
-      "AvailableQty": 5
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "885403982525",
       "Description": "SET INLET AND EXHAUST VALVE BS2/3/4",
       "Location": "Raipur",
@@ -93570,14 +93626,14 @@
       "PartNumber": "885418032516",
       "Description": "SET OF 3 FILTER (9902+9904+9916)",
       "Location": "Raigarh",
-      "AvailableQty": 37
+      "AvailableQty": 29
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "885418032516",
       "Description": "SET OF 3 FILTER (9902+9904+9916)",
       "Location": "Indore",
-      "AvailableQty": 114
+      "AvailableQty": 110
     },
     {
       "Brand": "TATA MOTORS",
@@ -93626,7 +93682,7 @@
       "PartNumber": "885418052516",
       "Description": "SET OF 2 FILTERS (WITH 9904 & 9916)",
       "Location": "Indore",
-      "AvailableQty": 91
+      "AvailableQty": 87
     },
     {
       "Brand": "TATA MOTORS",
@@ -94116,7 +94172,7 @@
       "PartNumber": "885426012516",
       "Description": "DETENT PIN KIT G600/750",
       "Location": "Indore",
-      "AvailableQty": 80
+      "AvailableQty": 76
     },
     {
       "Brand": "TATA Motors",
@@ -94130,7 +94186,7 @@
       "PartNumber": "885426012518",
       "Description": "SYNCHRO KIT G750",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA MOTORS",
@@ -94228,7 +94284,7 @@
       "PartNumber": "885426013518",
       "Description": "KIT-SYNCHRO G1150",
       "Location": "Raipur",
-      "AvailableQty": 29
+      "AvailableQty": 25
     },
     {
       "Brand": "TATA Motors",
@@ -94242,7 +94298,7 @@
       "PartNumber": "885426013518",
       "Description": "KIT-SYNCHRO G1150",
       "Location": "Indore",
-      "AvailableQty": 22
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -94319,7 +94375,7 @@
       "PartNumber": "885426014021",
       "Description": "GASKET KIT G1150",
       "Location": "Indore",
-      "AvailableQty": 58
+      "AvailableQty": 48
     },
     {
       "Brand": "TATA MOTORS",
@@ -94403,7 +94459,7 @@
       "PartNumber": "885426023518",
       "Description": "KIT-SYNCHRO REAR PLANETARY GB1150",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA MOTORS",
@@ -94431,7 +94487,7 @@
       "PartNumber": "885426023518",
       "Description": "KIT-SYNCHRO REAR PLANETARY GB1150",
       "Location": "Indore",
-      "AvailableQty": 13
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA MOTORS",
@@ -94515,7 +94571,7 @@
       "PartNumber": "885426032518",
       "Description": "CIRCLIP KIT G750",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -94529,7 +94585,7 @@
       "PartNumber": "885426032518",
       "Description": "CIRCLIP KIT G750",
       "Location": "Raigarh",
-      "AvailableQty": 5
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -94592,7 +94648,7 @@
       "PartNumber": "885426042518",
       "Description": "KIT-CIRCLIP G1150",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
@@ -95144,13 +95200,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "885442031618",
       "Description": "BRK LNG OS1 FF 4PCS W/O RVT 410X160 CARG",
-      "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "885442031618",
-      "Description": "BRK LNG OS1 FF 4PCS W/O RVT 410X160 CARG",
       "Location": "Neemuch",
       "AvailableQty": 4
     },
@@ -95383,7 +95432,7 @@
       "PartNumber": "885442071618",
       "Description": "BRK LNG STD RR-4 PCS W/RVT 410X180 CARGO",
       "Location": "Neemuch",
-      "AvailableQty": 12
+      "AvailableQty": 14
     },
     {
       "Brand": "TATA MOTORS",
@@ -95439,7 +95488,7 @@
       "PartNumber": "885442111618",
       "Description": "BRAKE LINING REAR-STD-W/RIVET-410X180-MB",
       "Location": "Raipur",
-      "AvailableQty": 290
+      "AvailableQty": 234
     },
     {
       "Brand": "TATA MOTORS",
@@ -95460,14 +95509,14 @@
       "PartNumber": "885442111618",
       "Description": "BRAKE LINING REAR-STD-W/RIVET-410X180-MB",
       "Location": "Raigarh",
-      "AvailableQty": 7
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA MOTORS",
       "PartNumber": "885442111618",
       "Description": "BRAKE LINING REAR-STD-W/RIVET-410X180-MB",
       "Location": "Indore",
-      "AvailableQty": 481
+      "AvailableQty": 545
     },
     {
       "Brand": "TATA MOTORS",
@@ -95663,7 +95712,7 @@
       "PartNumber": "885442212523",
       "Description": "BRAKE LINING FRONT-STD-4PCS W/O RIVET-41",
       "Location": "Indore",
-      "AvailableQty": 11
+      "AvailableQty": 29
     },
     {
       "Brand": "TATA Motors",
@@ -95943,7 +95992,7 @@
       "PartNumber": "885499102829",
       "Description": "KIT-OIL & FUEL FILTER ELEMENTS (ACE)",
       "Location": "Jabalpur",
-      "AvailableQty": 98
+      "AvailableQty": 68
     },
     {
       "Brand": "TATA Motors",
@@ -96265,7 +96314,7 @@
       "PartNumber": "886325013118",
       "Description": "ASSY. CLUTCH DISC 380 DIA. (ORGANIC)",
       "Location": "Indore",
-      "AvailableQty": 7
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -96349,7 +96398,7 @@
       "PartNumber": "886340000004",
       "Description": "ASSY WHEEL RIM TRAILER7.5X20(RL)(D/LOCK)",
       "Location": "Raipur",
-      "AvailableQty": 149
+      "AvailableQty": 44
     },
     {
       "Brand": "TATA Motors",
@@ -96433,7 +96482,7 @@
       "PartNumber": "886342000085",
       "Description": "BRK LNG STD RR-4 PCS W/RVT 410X180 VALUE",
       "Location": "Neemuch",
-      "AvailableQty": 6
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -96524,7 +96573,7 @@
       "PartNumber": "886399000003",
       "Description": "TATA GENUINE DEF 20 L (BUCKET)",
       "Location": "Raipur",
-      "AvailableQty": 514
+      "AvailableQty": 409
     },
     {
       "Brand": "TATA MOTORS",
@@ -96580,7 +96629,7 @@
       "PartNumber": "886399000003",
       "Description": "TATA GENUINE DEF 20 L (BUCKET)",
       "Location": "Jabalpur",
-      "AvailableQty": 884
+      "AvailableQty": 853
     },
     {
       "Brand": "TATA MOTORS",
@@ -96972,7 +97021,7 @@
       "PartNumber": "886399000044",
       "Description": "TATA GENUINE DEF 10 L",
       "Location": "Jabalpur",
-      "AvailableQty": 102
+      "AvailableQty": 97
     },
     {
       "Brand": "TATA Motors",
@@ -97252,7 +97301,7 @@
       "PartNumber": "886399000129",
       "Description": "ULTRA GREASE 500GM",
       "Location": "Indore",
-      "AvailableQty": 619
+      "AvailableQty": 595
     },
     {
       "Brand": "TATA Motors",
@@ -97308,14 +97357,14 @@
       "PartNumber": "886399000130",
       "Description": "ULTRA GREASE 1 KG",
       "Location": "Indore",
-      "AvailableQty": 277
+      "AvailableQty": 265
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "886399000130",
       "Description": "ULTRA GREASE 1 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 114
+      "AvailableQty": 102
     },
     {
       "Brand": "TATA Motors",
@@ -97371,14 +97420,14 @@
       "PartNumber": "886399000131",
       "Description": "ULTRA GREASE 2 KG",
       "Location": "Indore",
-      "AvailableQty": 94
+      "AvailableQty": 88
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "886399000131",
       "Description": "ULTRA GREASE 2 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 60
+      "AvailableQty": 78
     },
     {
       "Brand": "TATA Motors",
@@ -97448,7 +97497,7 @@
       "PartNumber": "886399000132",
       "Description": "ULTRA GREASE 3 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 56
+      "AvailableQty": 52
     },
     {
       "Brand": "TATA Motors",
@@ -97469,7 +97518,7 @@
       "PartNumber": "886399000133",
       "Description": "ULTRA GREASE 5 KG",
       "Location": "Raipur",
-      "AvailableQty": 109
+      "AvailableQty": 129
     },
     {
       "Brand": "TATA Motors",
@@ -97518,7 +97567,7 @@
       "PartNumber": "886399000133",
       "Description": "ULTRA GREASE 5 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 60
+      "AvailableQty": 58
     },
     {
       "Brand": "TATA Motors",
@@ -97539,7 +97588,7 @@
       "PartNumber": "886399000134",
       "Description": "ULTRA GREASE 7 KG",
       "Location": "Raipur",
-      "AvailableQty": 32
+      "AvailableQty": 47
     },
     {
       "Brand": "TATA Motors",
@@ -97588,7 +97637,7 @@
       "PartNumber": "886399000134",
       "Description": "ULTRA GREASE 7 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 45
+      "AvailableQty": 65
     },
     {
       "Brand": "TATA Motors",
@@ -97658,7 +97707,7 @@
       "PartNumber": "886399000135",
       "Description": "ULTRA GREASE 10 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 30
+      "AvailableQty": 50
     },
     {
       "Brand": "TATA Motors",
@@ -97672,7 +97721,7 @@
       "PartNumber": "886399000136",
       "Description": "ULTRA GREASE 20 KG",
       "Location": "Raipur",
-      "AvailableQty": 17
+      "AvailableQty": 27
     },
     {
       "Brand": "TATA Motors",
@@ -97903,7 +97952,7 @@
       "PartNumber": "886399000154",
       "Description": "RADIATOR COOLANT 5 LTR",
       "Location": "Raipur",
-      "AvailableQty": 135
+      "AvailableQty": 133
     },
     {
       "Brand": "TATA MOTORS",
@@ -98197,7 +98246,7 @@
       "PartNumber": "886399800062",
       "Description": "COOLANT 3 LITRE",
       "Location": "Raipur",
-      "AvailableQty": 80
+      "AvailableQty": 76
     },
     {
       "Brand": "TATA MOTORS",
@@ -98267,7 +98316,7 @@
       "PartNumber": "886399800063",
       "Description": "COOLANT 5 LITRE",
       "Location": "Raipur",
-      "AvailableQty": 76
+      "AvailableQty": 74
     },
     {
       "Brand": "TATA MOTORS",
@@ -98365,7 +98414,7 @@
       "PartNumber": "886399800065",
       "Description": "IMPERIAL HD GREASE 1 KG",
       "Location": "Raipur",
-      "AvailableQty": 167
+      "AvailableQty": 143
     },
     {
       "Brand": "TATA Motors",
@@ -98407,7 +98456,7 @@
       "PartNumber": "886399800065",
       "Description": "IMPERIAL HD GREASE 1 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 168
+      "AvailableQty": 156
     },
     {
       "Brand": "TATA Motors",
@@ -98421,7 +98470,7 @@
       "PartNumber": "886399800066",
       "Description": "IMPERIAL HD GREASE 2 KG",
       "Location": "Raipur",
-      "AvailableQty": 154
+      "AvailableQty": 130
     },
     {
       "Brand": "TATA Motors",
@@ -98526,7 +98575,7 @@
       "PartNumber": "886399800067",
       "Description": "IMPERIAL HD GREASE 3 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 29
+      "AvailableQty": 25
     },
     {
       "Brand": "TATA MOTORS",
@@ -98583,6 +98632,13 @@
       "Description": "IMPERIAL HD GREASE 5 KG",
       "Location": "Indore",
       "AvailableQty": 27
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "886399800068",
+      "Description": "IMPERIAL HD GREASE 5 KG",
+      "Location": "Jabalpur",
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA MOTORS",
@@ -98652,7 +98708,7 @@
       "PartNumber": "886399800069",
       "Description": "IMPERIAL HD GREASE 7 KG",
       "Location": "Jabalpur",
-      "AvailableQty": 3
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -98736,7 +98792,7 @@
       "PartNumber": "886399800076",
       "Description": "IMPERIAL HD GREASE PACK 10KG",
       "Location": "Raipur",
-      "AvailableQty": 31
+      "AvailableQty": 21
     },
     {
       "Brand": "TATA Motors",
@@ -98764,7 +98820,7 @@
       "PartNumber": "886399800076",
       "Description": "IMPERIAL HD GREASE PACK 10KG",
       "Location": "Jabalpur",
-      "AvailableQty": 3
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA Motors",
@@ -98817,6 +98873,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "886399980024",
+      "Description": "Synthetic GREASE PACK 1 KG",
+      "Location": "Jabalpur",
+      "AvailableQty": 12
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "886399980026",
       "Description": "SYNTHETIC GREASE PACK 3 KG",
       "Location": "Raipur",
@@ -98845,10 +98908,24 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "886399980026",
+      "Description": "SYNTHETIC GREASE PACK 3 KG",
+      "Location": "Jabalpur",
+      "AvailableQty": 16
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "886399980027",
       "Description": "SYNTHETIC GREASE PACK 20 KG",
       "Location": "Raipur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "886399980027",
+      "Description": "SYNTHETIC GREASE PACK 20 KG",
+      "Location": "Jabalpur",
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -99051,7 +99128,7 @@
       "PartNumber": "886403000003",
       "Description": "FLYWHEEL 380 DIA 138T 6BT/5.6L BS3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -99072,7 +99149,7 @@
       "PartNumber": "886403000003",
       "Description": "FLYWHEEL 380 DIA 138T 6BT/5.6L BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 11
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -99149,7 +99226,7 @@
       "PartNumber": "886409000001",
       "Description": "ASSY. FUEL FILTER 4SPCR BS3/4/6",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -99212,14 +99289,14 @@
       "PartNumber": "886409000004",
       "Description": "AIR FILTER ELEMENT BS3/4/6",
       "Location": "Jabalpur",
-      "AvailableQty": 117
+      "AvailableQty": 116
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "886409000005",
       "Description": "KIT FILTER ELEMENT 800CC BS6",
       "Location": "Jabalpur",
-      "AvailableQty": 2
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -100017,7 +100094,7 @@
       "PartNumber": "886703000041",
       "Description": "CR Brg Frac Set 2518 STD",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -100122,7 +100199,7 @@
       "PartNumber": "886703000046",
       "Description": "Main Brg Set 2518 STD",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -100451,7 +100528,7 @@
       "PartNumber": "886703142786",
       "Description": "POLY V BELT 8PK1422",
       "Location": "Raipur",
-      "AvailableQty": 21
+      "AvailableQty": 16
     },
     {
       "Brand": "TATA Motors",
@@ -100507,7 +100584,7 @@
       "PartNumber": "886705000003",
       "Description": "TENSIONER BELT BS6/BS6 PH2",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -100528,7 +100605,7 @@
       "PartNumber": "886705012786",
       "Description": "SET-IN/EX VALVE SEAT INSERT 6BT BS3/4",
       "Location": "Raipur",
-      "AvailableQty": 66
+      "AvailableQty": 65
     },
     {
       "Brand": "TATA MOTORS",
@@ -100675,7 +100752,7 @@
       "PartNumber": "886709000022",
       "Description": "OIL SEAL INNER 109RR METAL CASING BS3/4/",
       "Location": "Raipur",
-      "AvailableQty": 783
+      "AvailableQty": 693
     },
     {
       "Brand": "TATA Motors",
@@ -100696,7 +100773,7 @@
       "PartNumber": "886709000022",
       "Description": "OIL SEAL INNER 109RR METAL CASING BS3/4/",
       "Location": "Indore",
-      "AvailableQty": 835
+      "AvailableQty": 774
     },
     {
       "Brand": "TATA Motors",
@@ -100710,7 +100787,14 @@
       "PartNumber": "886709000023",
       "Description": "OILSEAL OUTER 109RR METAL CASING BS3/4/6",
       "Location": "Raipur",
-      "AvailableQty": 171
+      "AvailableQty": 101
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "886709000023",
+      "Description": "OILSEAL OUTER 109RR METAL CASING BS3/4/6",
+      "Location": "Jagdalpur",
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA MOTORS",
@@ -100738,7 +100822,7 @@
       "PartNumber": "886709000023",
       "Description": "OILSEAL OUTER 109RR METAL CASING BS3/4/6",
       "Location": "Neemuch",
-      "AvailableQty": 30
+      "AvailableQty": 35
     },
     {
       "Brand": "TATA Motors",
@@ -100941,14 +101025,14 @@
       "PartNumber": "886715000071",
       "Description": "TENSIONER BELT BS4",
       "Location": "Raipur",
-      "AvailableQty": 28
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "886715000071",
       "Description": "TENSIONER BELT BS4",
       "Location": "Raigarh",
-      "AvailableQty": 8
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -100997,7 +101081,7 @@
       "PartNumber": "886715012790",
       "Description": "POLY-V BELT 4PK720",
       "Location": "Jabalpur",
-      "AvailableQty": 4
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA Motors",
@@ -101227,6 +101311,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "886720000004",
       "Description": "WATER PUMP - HIGH FLOW 6BT BS3/4",
+      "Location": "Jagdalpur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "886720000004",
+      "Description": "WATER PUMP - HIGH FLOW 6BT BS3/4",
       "Location": "Korba",
       "AvailableQty": 2
     },
@@ -101242,7 +101333,7 @@
       "PartNumber": "886720000004",
       "Description": "WATER PUMP - HIGH FLOW 6BT BS3/4",
       "Location": "Indore",
-      "AvailableQty": 49
+      "AvailableQty": 50
     },
     {
       "Brand": "TATA Motors",
@@ -101389,7 +101480,7 @@
       "PartNumber": "886720022786",
       "Description": "POLY V BELT 8PK1585",
       "Location": "Raipur",
-      "AvailableQty": 36
+      "AvailableQty": 34
     },
     {
       "Brand": "TATA Motors",
@@ -101410,7 +101501,7 @@
       "PartNumber": "886720022786",
       "Description": "POLY V BELT 8PK1585",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 12
     },
     {
       "Brand": "TATA Motors",
@@ -101809,7 +101900,7 @@
       "PartNumber": "886725000020",
       "Description": "CLUTCH FACING 380 DIA WITH RIVETS",
       "Location": "Raipur",
-      "AvailableQty": 15
+      "AvailableQty": 8
     },
     {
       "Brand": "TATA MOTORS",
@@ -102278,7 +102369,7 @@
       "PartNumber": "886726022715",
       "Description": "OIL SEAL",
       "Location": "Indore",
-      "AvailableQty": 52
+      "AvailableQty": 50
     },
     {
       "Brand": "TATA Motors",
@@ -104112,7 +104203,7 @@
       "PartNumber": "886732024825",
       "Description": "ASSY. MAIN AIR SPRING 12.5T LA LPT4825",
       "Location": "Raipur",
-      "AvailableQty": 44
+      "AvailableQty": 40
     },
     {
       "Brand": "TATA Motors",
@@ -104140,7 +104231,7 @@
       "PartNumber": "886732034825",
       "Description": "ASSY. MAIN AIR SPRING 12.5T LA LPT4825",
       "Location": "Raipur",
-      "AvailableQty": 27
+      "AvailableQty": 26
     },
     {
       "Brand": "TATA Motors",
@@ -104161,7 +104252,7 @@
       "PartNumber": "886732034825",
       "Description": "ASSY. MAIN AIR SPRING 12.5T LA LPT4825",
       "Location": "Neemuch",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -104175,7 +104266,7 @@
       "PartNumber": "886733000007",
       "Description": "BEARING KIT FRT AXLE 30204+320/32-BS3/4",
       "Location": "Jabalpur",
-      "AvailableQty": 7
+      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -104315,7 +104406,7 @@
       "PartNumber": "886733012846",
       "Description": "HUB SEAL 6.5T P2 AXLE BS3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 88
+      "AvailableQty": 84
     },
     {
       "Brand": "TATA Motors",
@@ -104483,7 +104574,7 @@
       "PartNumber": "886735000024",
       "Description": "REAR AXLE SHAFT L992/SPL37/T38 RA109SRT",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -104539,7 +104630,7 @@
       "PartNumber": "886735000026",
       "Description": "REAR AXLE SHAFT L1016/SPL37/T38 RA109",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -104602,7 +104693,7 @@
       "PartNumber": "886735000028",
       "Description": "REAR AXLE SHAFT BS3/4/6",
       "Location": "Raigarh",
-      "AvailableQty": 23
+      "AvailableQty": 21
     },
     {
       "Brand": "TATA Motors",
@@ -104791,7 +104882,7 @@
       "PartNumber": "886735000063",
       "Description": "DIFF BEVEL AND AXLE GEAR W/SPIDER RA110",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA MOTORS",
@@ -104826,7 +104917,7 @@
       "PartNumber": "886735000065",
       "Description": "DIFF. HOUSING ASSY WITH GEARS",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "TATA Motors",
@@ -105008,7 +105099,7 @@
       "PartNumber": "886735022732",
       "Description": "PINION CWP 41/6 RA109/RA109SRT 0130CWP",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 1
     },
     {
       "Brand": "TATA Motors",
@@ -105078,7 +105169,7 @@
       "PartNumber": "886735032732",
       "Description": "PINION CWP 41/7 RA109/RA109SRT 0131CWP",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -105134,7 +105225,7 @@
       "PartNumber": "886735052732",
       "Description": "PINION CWP 39/7 RA109/RA109SRT 0249CWP",
       "Location": "Indore",
-      "AvailableQty": 3
+      "AvailableQty": 13
     },
     {
       "Brand": "TATA Motors",
@@ -105169,14 +105260,14 @@
       "PartNumber": "886741000045",
       "Description": "CROSS ASSY LPT 3118 (DIA 48X134.2MM)",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
       "PartNumber": "886741000045",
       "Description": "CROSS ASSY LPT 3118 (DIA 48X134.2MM)",
       "Location": "Raigarh",
-      "AvailableQty": 10
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -105240,13 +105331,6 @@
       "Description": "CROSS ASSY LPT 2518 (DIA 42X129MM)",
       "Location": "Jagdalpur",
       "AvailableQty": 1
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "886741000047",
-      "Description": "CROSS ASSY LPT 2518 (DIA 42X129MM)",
-      "Location": "Raigarh",
-      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -105315,13 +105399,6 @@
       "Brand": "TATA Motors",
       "PartNumber": "886741000051",
       "Description": "UJ KIT 41.28X126",
-      "Location": "Raipur",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "886741000051",
-      "Description": "UJ KIT 41.28X126",
       "Location": "Jagdalpur",
       "AvailableQty": 4
     },
@@ -105330,7 +105407,7 @@
       "PartNumber": "886741000051",
       "Description": "UJ KIT 41.28X126",
       "Location": "Raigarh",
-      "AvailableQty": 1
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -105365,7 +105442,7 @@
       "PartNumber": "886741000052",
       "Description": "U J CROSS LPT 3718 (52X147)",
       "Location": "Indore",
-      "AvailableQty": 14
+      "AvailableQty": 39
     },
     {
       "Brand": "TATA Motors",
@@ -105700,6 +105777,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "886742000015",
       "Description": "BRAKE LINING-STD-4PCS W/RIVET-410X178",
+      "Location": "Raigarh",
+      "AvailableQty": 32
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "886742000015",
+      "Description": "BRAKE LINING-STD-4PCS W/RIVET-410X178",
       "Location": "Indore",
       "AvailableQty": 42
     },
@@ -105842,13 +105926,6 @@
       "Description": "STEERING TANK FILTER CARTRIDGE (ZF TYPE)",
       "Location": "Raipur",
       "AvailableQty": 20
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "886746000002",
-      "Description": "STEERING TANK FILTER CARTRIDGE (ZF TYPE)",
-      "Location": "Raigarh",
-      "AvailableQty": 9
     },
     {
       "Brand": "TATA Motors",
@@ -107364,6 +107441,13 @@
     },
     {
       "Brand": "TATA Motors",
+      "PartNumber": "886781000067",
+      "Description": "GLOW PLUG ACE",
+      "Location": "Jabalpur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "TATA Motors",
       "PartNumber": "886782000017",
       "Description": "WIPER BLADE 24 WITH ROD-BOLT",
       "Location": "Raipur",
@@ -107539,13 +107623,6 @@
     },
     {
       "Brand": "TATA Motors",
-      "PartNumber": "886782000039",
-      "Description": "WIPER BLADE 26-BOLT",
-      "Location": "Indore",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "TATA Motors",
       "PartNumber": "886782000041",
       "Description": "WIPER BLADE 19-U HOOK",
       "Location": "Raipur",
@@ -107570,7 +107647,7 @@
       "PartNumber": "886799000001",
       "Description": "METAL O SEAL - LIQUID GASKET MAKER 25 GM",
       "Location": "Raipur",
-      "AvailableQty": 1767
+      "AvailableQty": 1747
     },
     {
       "Brand": "TATA Motors",
@@ -107619,7 +107696,7 @@
       "PartNumber": "886799000002",
       "Description": "METAL O SEAL - LIQUID GASKET MAKER 85 GM",
       "Location": "Raipur",
-      "AvailableQty": 1657
+      "AvailableQty": 1637
     },
     {
       "Brand": "TATA Motors",
@@ -110006,21 +110083,21 @@
       "PartNumber": "A066V796",
       "Description": "CCC-A066V796-SENSOR,NITROGEN OXIDE",
       "Location": "Raipur",
-      "AvailableQty": 3
+      "AvailableQty": 11
     },
     {
       "Brand": "CCC",
       "PartNumber": "A066V796",
       "Description": "CCC-A066V796-SENSOR,NITROGEN OXIDE",
       "Location": "Jagdalpur",
-      "AvailableQty": 2
+      "AvailableQty": 3
     },
     {
       "Brand": "CCC",
       "PartNumber": "A066V798",
       "Description": "CCC-A066V798-SENSOR,NITROGEN OXIDE",
       "Location": "Raipur",
-      "AvailableQty": 22
+      "AvailableQty": 36
     },
     {
       "Brand": "CCC",
@@ -110076,7 +110153,7 @@
       "PartNumber": "A067C431-RX",
       "Description": "CCC-A067C431-RX-RECON MODULE,DPF CATALYST-570114110235",
       "Location": "Raipur",
-      "AvailableQty": 1
+      "AvailableQty": 2
     },
     {
       "Brand": "CCC",
@@ -110413,6 +110490,13 @@
       "Description": "CCC-A072Y568-MODULE,ELECTRONIC CONTROL",
       "Location": "Bilaspur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "CCC",
+      "PartNumber": "A073K142",
+      "Description": "CCC-A073K142-Lid,Housing Liquid-573714990135",
+      "Location": "Raipur",
+      "AvailableQty": 30
     },
     {
       "Brand": "CCC",
@@ -111154,7 +111238,7 @@
       "PartNumber": "CBS490005",
       "Description": "RSB-CBS490005-490 JT. HONEY COMB RUBBER HSG. SUB ASSY.(DIA 55 Bearing)",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 5
     },
     {
       "Brand": "RSB",
@@ -111399,7 +111483,7 @@
       "PartNumber": "CPF620004",
       "Description": "RSB-CPF620004-620 JT. COUPLING FLANGE (NEW)",
       "Location": "Raipur",
-      "AvailableQty": 24
+      "AvailableQty": 21
     },
     {
       "Brand": "RSB",
@@ -111413,7 +111497,7 @@
       "PartNumber": "CPF680001",
       "Description": "RSB-CPF680001-680 COUPLING FLANGE (DIA 180)",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 6
     },
     {
       "Brand": "RSB",
@@ -111489,13 +111573,6 @@
       "Brand": "JOST",
       "PartNumber": "E-SK8201-216-01",
       "Description": "JOST-E-SK8201-216-01-Fabricated Pedestal (172mm)",
-      "Location": "Raipur",
-      "AvailableQty": 2
-    },
-    {
-      "Brand": "JOST",
-      "PartNumber": "E-SK8201-216-01",
-      "Description": "JOST-E-SK8201-216-01-Fabricated Pedestal (172mm)",
       "Location": "Raigarh",
       "AvailableQty": 2
     },
@@ -111504,7 +111581,7 @@
       "PartNumber": "E-SK8201-216-02",
       "Description": "JOST-E-SK8201-216-02-Fabricated Pedestal (205mm)",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -111721,7 +111798,7 @@
       "PartNumber": "FCL0002130001",
       "Description": "TN-FCL0002130001-COOLANT FOR DIESEL ENGINE(1L) GREEN",
       "Location": "Raipur",
-      "AvailableQty": 60
+      "AvailableQty": 20
     },
     {
       "Brand": "DRiV - CTOH",
@@ -111896,7 +111973,7 @@
       "PartNumber": "FEP590004",
       "Description": "RSB-FEP590004-590 JT. FRONT END PIECE (Double Bolt )",
       "Location": "Raipur",
-      "AvailableQty": 14
+      "AvailableQty": 11
     },
     {
       "Brand": "RSB",
@@ -113086,7 +113163,7 @@
       "PartNumber": "FLY590008",
       "Description": "RSB-FLY590008-590 JT. FLANGE YOKE (DIA 150)",
       "Location": "Raipur",
-      "AvailableQty": 9
+      "AvailableQty": 5
     },
     {
       "Brand": "RSB",
@@ -113114,7 +113191,7 @@
       "PartNumber": "FLY590H13",
       "Description": "RSB-FLY590H13-590H FLANGE YOKE",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 11
     },
     {
       "Brand": "RSB",
@@ -113142,7 +113219,7 @@
       "PartNumber": "FLY620009",
       "Description": "RSB-FLY620009-620 JT. FLANGE YOKE",
       "Location": "Raipur",
-      "AvailableQty": 17
+      "AvailableQty": 14
     },
     {
       "Brand": "RSB",
@@ -113800,7 +113877,7 @@
       "PartNumber": "GV1074K",
       "Description": "TN-GV1074K-HERO GLAMOUR/SUPER SPLENDOR BS6",
       "Location": "Raipur",
-      "AvailableQty": 20
+      "AvailableQty": 10
     },
     {
       "Brand": "DRiV - 2W",
@@ -113883,6 +113960,13 @@
       "Brand": "DRiV - CTOH",
       "PartNumber": "GYCR1010-AD",
       "Description": "TN-GYCR1010-AD-BRG CON ROD CUMMINS EURO 2 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1010-AD",
+      "Description": "TN-GYCR1010-AD-BRG CON ROD CUMMINS EURO 2 CL",
       "Location": "Indore",
       "AvailableQty": 6
     },
@@ -113904,6 +113988,13 @@
       "Brand": "DRiV - CTOH",
       "PartNumber": "GYCR1010-BD",
       "Description": "TN-GYCR1010-BD-BRG CON ROD CUMMINS EURO 2 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1010-BD",
+      "Description": "TN-GYCR1010-BD-BRG CON ROD CUMMINS EURO 2 CL",
       "Location": "Indore",
       "AvailableQty": 10
     },
@@ -113913,6 +114004,13 @@
       "Description": "TN-GYCR1010-SD-BRG CON ROD CUMMINS EURO 2 CL",
       "Location": "Raipur",
       "AvailableQty": 10
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1010-SD",
+      "Description": "TN-GYCR1010-SD-BRG CON ROD CUMMINS EURO 2 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "DRiV - CTOH",
@@ -113946,6 +114044,13 @@
       "Brand": "DRiV - CTOH",
       "PartNumber": "GYCR1020-AD",
       "Description": "TN-GYCR1020-AD-BRG CON ROD CUMMINS EURO 3 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1020-AD",
+      "Description": "TN-GYCR1020-AD-BRG CON ROD CUMMINS EURO 3 CL",
       "Location": "Indore",
       "AvailableQty": 24
     },
@@ -113965,10 +114070,24 @@
     },
     {
       "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1020-BD",
+      "Description": "TN-GYCR1020-BD-BRG CON ROD CUMMINS EURO 3 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
       "PartNumber": "GYCR1020-SD",
       "Description": "TN-GYCR1020-SD-BRG CON ROD CUMMINS EURO 3 CL",
       "Location": "Raipur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYCR1020-SD",
+      "Description": "TN-GYCR1020-SD-BRG CON ROD CUMMINS EURO 3 CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114163,6 +114282,13 @@
       "Brand": "DRiV - CTOH",
       "PartNumber": "GYMB1010-AD",
       "Description": "TN-GYMB1010-AD-BRG MAIN TATA CUMMINS AT",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYMB1010-AD",
+      "Description": "TN-GYMB1010-AD-BRG MAIN TATA CUMMINS AT",
       "Location": "Indore",
       "AvailableQty": 12
     },
@@ -114175,10 +114301,24 @@
     },
     {
       "Brand": "DRiV - CTOH",
+      "PartNumber": "GYMB1010-BD",
+      "Description": "TN-GYMB1010-BD-BRG MAIN TATA CUMMINS AT",
+      "Location": "Raigarh",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "DRiV - CTOH",
       "PartNumber": "GYMB1010-SD",
       "Description": "TN-GYMB1010-SD-BRG MAIN TATA CUMMINS AT",
       "Location": "Raipur",
       "AvailableQty": 14
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYMB1010-SD",
+      "Description": "TN-GYMB1010-SD-BRG MAIN TATA CUMMINS AT",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114361,6 +114501,13 @@
       "Description": "TN-GYSE1010-SD-BRG BUSHES TATA CUMMINS CL",
       "Location": "Raipur",
       "AvailableQty": 14
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "GYSE1010-SD",
+      "Description": "TN-GYSE1010-SD-BRG BUSHES TATA CUMMINS CL",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114711,13 +114858,6 @@
       "Description": "3M-IS260046831-AS Cloth Pack of 6 (16X16)",
       "Location": "Raipur",
       "AvailableQty": 5
-    },
-    {
-      "Brand": "3M",
-      "PartNumber": "IS260046963",
-      "Description": "3M-IS260046963-3M Professional Shampoo 20",
-      "Location": "Raipur",
-      "AvailableQty": 1
     },
     {
       "Brand": "3M",
@@ -115200,7 +115340,7 @@
       "PartNumber": "LFS590H02",
       "Description": "RSB-LFS590H02-590-H Long Fork Sub Assy-180 mm slip",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 3
     },
     {
       "Brand": "RSB",
@@ -115256,7 +115396,7 @@
       "PartNumber": "LFS680001",
       "Description": "RSB-LFS680001-680 LONG FORK SUB ASSY 110 SLIP",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 1
     },
     {
       "Brand": "RSB",
@@ -116278,7 +116418,7 @@
       "PartNumber": "RH0490M01",
       "Description": "RSB-RH0490M01-490M REAR HOUSING 140 SLIP",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 5
     },
     {
       "Brand": "RSB",
@@ -116670,14 +116810,14 @@
       "PartNumber": "SHF680001",
       "Description": "RSB-SHF680001-680 JT. SHORT FORK",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 8
     },
     {
       "Brand": "JOST",
       "PartNumber": "SK 1489",
       "Description": "JOST-SK 1489-Lock jaw",
       "Location": "Raipur",
-      "AvailableQty": 60
+      "AvailableQty": 55
     },
     {
       "Brand": "JOST",
@@ -116705,7 +116845,7 @@
       "PartNumber": "SK 2105-19",
       "Description": "JOST-SK 2105-19-Wearing ring",
       "Location": "Raipur",
-      "AvailableQty": 38
+      "AvailableQty": 33
     },
     {
       "Brand": "JOST",
@@ -116775,7 +116915,7 @@
       "PartNumber": "SK 2905-94",
       "Description": "JOST-SK 2905-94-Rubber bush",
       "Location": "Raipur",
-      "AvailableQty": 217
+      "AvailableQty": 177
     },
     {
       "Brand": "JOST",
@@ -116803,7 +116943,7 @@
       "PartNumber": "SK0053000",
       "Description": "JOST-SK0053000-Wearing Ring",
       "Location": "Raipur",
-      "AvailableQty": 12
+      "AvailableQty": 7
     },
     {
       "Brand": "JOST",
@@ -116852,7 +116992,7 @@
       "PartNumber": "SK8101-204",
       "Description": "JOST-SK8101-204-Rubber Bush",
       "Location": "Raipur",
-      "AvailableQty": 384
+      "AvailableQty": 324
     },
     {
       "Brand": "JOST",
@@ -116887,7 +117027,7 @@
       "PartNumber": "SK8101-222",
       "Description": "JOST-SK8101-222-180 Pedestal",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 6
     },
     {
       "Brand": "JOST",
@@ -116915,7 +117055,7 @@
       "PartNumber": "SK8101-308",
       "Description": "JOST-SK8101-308-Socket Head Bolt",
       "Location": "Raipur",
-      "AvailableQty": 482
+      "AvailableQty": 282
     },
     {
       "Brand": "JOST",
@@ -116929,7 +117069,7 @@
       "PartNumber": "SK8103-005",
       "Description": "JOST-SK8103-005-Locking Jaw",
       "Location": "Raipur",
-      "AvailableQty": 8
+      "AvailableQty": 6
     },
     {
       "Brand": "JOST",
@@ -116985,7 +117125,7 @@
       "PartNumber": "SRF28175A0108",
       "Description": "RSB-SRF28175A0108-Jaw",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 5
     },
     {
       "Brand": "RSB",
@@ -117279,7 +117419,7 @@
       "PartNumber": "TMGOCK410W30005C",
       "Description": "TMGO Engine Oil CK410W30 5 Litres PROMO",
       "Location": "Indore",
-      "AvailableQty": 62
+      "AvailableQty": 90
     },
     {
       "Brand": "TATA MOTORS",
@@ -117287,13 +117427,6 @@
       "Description": "TMGO Engine Oil CK410W30 5 Litres PROMO",
       "Location": "Neemuch",
       "AvailableQty": 4
-    },
-    {
-      "Brand": "TATA Motors",
-      "PartNumber": "TMGOCK410W30015C",
-      "Description": "TMGO Engine Oil CK410W30 15 Litres PROMO",
-      "Location": "Khandwa",
-      "AvailableQty": 7
     },
     {
       "Brand": "TATA MOTORS",
@@ -117314,7 +117447,7 @@
       "PartNumber": "TMGOCK415W40",
       "Description": "TMGO Engine oil CK415W40 BSVI",
       "Location": "Indore",
-      "AvailableQty": 1470000
+      "AvailableQty": 1260000
     },
     {
       "Brand": "TATA Motors",
@@ -117370,7 +117503,7 @@
       "PartNumber": "TMGOCK415W40010C",
       "Description": "TMGO Engine Oil CK415W40 10 Litres PROMO",
       "Location": "Indore",
-      "AvailableQty": 62
+      "AvailableQty": 60
     },
     {
       "Brand": "TATA MOTORS",
@@ -117412,7 +117545,7 @@
       "PartNumber": "TMGOCK415W40020C",
       "Description": "TMGO Engine Oil CK415W40 20 Litres PROMO",
       "Location": "Indore",
-      "AvailableQty": 39
+      "AvailableQty": 57
     },
     {
       "Brand": "TATA Motors",
@@ -117454,7 +117587,7 @@
       "PartNumber": "TMGOCK415W40027C",
       "Description": "TMGO Engine Oil CK415W40 27 Litres PROMO",
       "Location": "Indore Tata Motors",
-      "AvailableQty": 48
+      "AvailableQty": 37
     },
     {
       "Brand": "TATA MOTORS",
@@ -117489,7 +117622,7 @@
       "PartNumber": "TMGOEOCH4003C",
       "Description": "TMGO Diesel Engine OilCH415W40 3 Litres",
       "Location": "Indore",
-      "AvailableQty": 12
+      "AvailableQty": 24
     },
     {
       "Brand": "TATA MOTORS",
@@ -117503,7 +117636,7 @@
       "PartNumber": "TMGOEOCH4007C",
       "Description": "TMGO Diesel Engine OilCH415W40 7.5 Litre",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA MOTORS",
@@ -117524,7 +117657,7 @@
       "PartNumber": "TMGOEOCI4P001",
       "Description": "TMGO DIESEL ENGINE OILCI415W40 1 LITRES",
       "Location": "Indore",
-      "AvailableQty": 172
+      "AvailableQty": 352
     },
     {
       "Brand": "TATA MOTORS",
@@ -117587,7 +117720,7 @@
       "PartNumber": "TMGOEOCI4P007C",
       "Description": "TMGO Diesel Engine OilCI415W40 7.5L PROM",
       "Location": "Indore",
-      "AvailableQty": 20
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA Motors",
@@ -117602,6 +117735,13 @@
       "Description": "TMGO Diesel Engine OilCI415W40 7.5L PROM",
       "Location": "Khandwa",
       "AvailableQty": 8
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "TMGOEOCI4P010",
+      "Description": "TMGO Diesel Engine OilCI415W40 10 Litres",
+      "Location": "Indore",
+      "AvailableQty": 10
     },
     {
       "Brand": "TATA Motors",
@@ -117622,7 +117762,7 @@
       "PartNumber": "TMGOEOCI4P011C",
       "Description": "TMGO Diesel Engine OilCI415W40 11L PROM",
       "Location": "Indore",
-      "AvailableQty": 2
+      "AvailableQty": 30
     },
     {
       "Brand": "TATA Motors",
@@ -117656,6 +117796,13 @@
       "Brand": "TATA MOTORS",
       "PartNumber": "TMGOEOCI4P015C",
       "Description": "TMGO Diesel Engine OilCI415W40 15 Litres Promo",
+      "Location": "Indore",
+      "AvailableQty": 36
+    },
+    {
+      "Brand": "TATA MOTORS",
+      "PartNumber": "TMGOEOCI4P015C",
+      "Description": "TMGO Diesel Engine OilCI415W40 15 Litres Promo",
       "Location": "Neemuch",
       "AvailableQty": 21
     },
@@ -117678,7 +117825,7 @@
       "PartNumber": "TMGOEOCI4P018C",
       "Description": "TMGO Diesel Engine OilCI415W40 18L PROM",
       "Location": "Indore",
-      "AvailableQty": 31
+      "AvailableQty": 51
     },
     {
       "Brand": "TATA MOTORS",
@@ -117699,7 +117846,7 @@
       "PartNumber": "TMGOEOCI4P021C",
       "Description": "TMGO Diesel Engine OilCI415W40 21L PROM",
       "Location": "Indore",
-      "AvailableQty": 9
+      "AvailableQty": 7
     },
     {
       "Brand": "TATA Motors",
@@ -117741,7 +117888,7 @@
       "PartNumber": "TMGOGR80W90005C",
       "Description": "TMGO Gear Oil 80W90LL 5 Litres PROMO",
       "Location": "Indore",
-      "AvailableQty": 48
+      "AvailableQty": 28
     },
     {
       "Brand": "TATA Motors",
@@ -117768,6 +117915,13 @@
       "Brand": "TATA Motors",
       "PartNumber": "TMGOGR80W90007C",
       "Description": "TMGO Gear Oil 80W90LL 7.5 Litres PROM",
+      "Location": "Indore",
+      "AvailableQty": 25
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "TMGOGR80W90007C",
+      "Description": "TMGO Gear Oil 80W90LL 7.5 Litres PROM",
       "Location": "Neemuch",
       "AvailableQty": 3
     },
@@ -117784,6 +117938,13 @@
       "Description": "TMGO Gear Oil 80W90LL 10 Litres",
       "Location": "Korba",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "TATA Motors",
+      "PartNumber": "TMGOGR80W90010",
+      "Description": "TMGO Gear Oil 80W90LL 10 Litres",
+      "Location": "Indore",
+      "AvailableQty": 6
     },
     {
       "Brand": "TATA Motors",
@@ -117846,7 +118007,7 @@
       "PartNumber": "TMGORA80W140010",
       "Description": "TMGO Rear Axle Oil 80W140LL 10 Litres",
       "Location": "Indore",
-      "AvailableQty": 10
+      "AvailableQty": 20
     },
     {
       "Brand": "TATA MOTORS",
@@ -117860,7 +118021,7 @@
       "PartNumber": "TMGORA80W140015",
       "Description": "TMGO Rear Axle Oil 80W140LL 15 Litres",
       "Location": "Indore",
-      "AvailableQty": 5
+      "AvailableQty": 15
     },
     {
       "Brand": "TATA Motors",
@@ -117874,7 +118035,7 @@
       "PartNumber": "TMGORA85W140001C",
       "Description": "TMGO Rear Axle Oil 85W140 1 Litre PROMO",
       "Location": "Indore",
-      "AvailableQty": 50
+      "AvailableQty": 90
     },
     {
       "Brand": "TATA Motors",
@@ -117916,7 +118077,7 @@
       "PartNumber": "TMGORA85W140012C",
       "Description": "TMGO Rear Axle Oil 85W140 12 Litres PROM",
       "Location": "Indore",
-      "AvailableQty": 42
+      "AvailableQty": 62
     },
     {
       "Brand": "TATA MOTORS",
@@ -118056,7 +118217,7 @@
       "PartNumber": "UVJ590005",
       "Description": "RSB-UVJ590005-590 Jt UJ Cross (Life Time)",
       "Location": "Raipur",
-      "AvailableQty": 472
+      "AvailableQty": 412
     },
     {
       "Brand": "RSB",
@@ -118105,7 +118266,7 @@
       "PartNumber": "UVJ592002",
       "Description": "RSB-UVJ592002-592 UJ CROSS ASSY NG",
       "Location": "Raipur",
-      "AvailableQty": 167
+      "AvailableQty": 137
     },
     {
       "Brand": "RSB",
@@ -118119,7 +118280,7 @@
       "PartNumber": "UVJ620002",
       "Description": "RSB-UVJ620002-620 JT. UJ CROSS ASSY.-NG",
       "Location": "Raipur",
-      "AvailableQty": 165
+      "AvailableQty": 145
     },
     {
       "Brand": "RSB",
@@ -118154,7 +118315,7 @@
       "PartNumber": "UVJ680001",
       "Description": "RSB-UVJ680001-680 JT. UJ CROSS ASSY.",
       "Location": "Raipur",
-      "AvailableQty": 81
+      "AvailableQty": 51
     },
     {
       "Brand": "RSB",
